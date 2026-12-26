@@ -1,0 +1,1061 @@
+respondent_id,collection_date,collector_name,region,site_type,sample_weight_g,moisture_pct,ph_level,hmf_mg_kg,satisfaction_score
+SURV-20260973,2026-03-27,Peter Kamau,Nyanza,Forest Edge,384.5,20.16,3.99,5.6,4.0
+SURV-20260313,2026-01-22,Sarah O'Connor,Nyanza,Agroforestry,268.5,17.75,4.16,17.2,
+SURV-20260071,2026-05-24,Peter Kamau,western ,Wetland Buffer,164.9,22.05,4.29,18.3,3.0
+SURV-20260903,2026-02-09,Sarah O'Connor,Western,forest edge,,16.41,3.21,14.8,1.0
+SURV-20260175,2026-05-06,Grace Wanjiku,Rift Valley,Agroforestry,257.2g,20.23,3.93,25.7 mg/kg,3.0
+SURV-20260717,2026-04-04,pETER kAMAU,Rift Valley,agro-forestry,252.8,17.35,4.12,23.4,4.0
+SURV-20260309,2026-02-26,Brian Kiprop,EASTERN MAU,Agroforestry,203.1,16.19,3.79,14.5,1.0
+SURV-20260662,2026-05-13,pETER kAMAU,Nyanza,Agroforestry,229.3,19.24,4.31,10.2,2.0
+SURV-20260175,2026-05-06,Grace Wanjiku,Rift Valley,Agroforestry,257.2g,20.23,3.93,25.7 mg/kg,3.0
+SURV-20260193,2026-04-20,  david ochieng ,Western,Deep Forest,280.6g,17.63,4.77,8.6,4.0
+SURV-20260353,2026-02-23,Brian Kiprop,Eastern Mau,Forest Edge,305.5,21.02,4.27,24.7,4.0
+SURV-20260429,2026-01-05,  faith chepkoech ,Western,Agroforestry,125.7,18.44,4.16,21.9 mg/kg,4.0
+SURV-20260110,2026-05-07,grace wanjiku,E. Mau,Forest Edge,201.1,17.74,4.27,6.8,3.0
+SURV-20260661,2026-02-01,Peter Kamau,Eastern Mau,Deep Forest,274.6,17.24,4.28,14.0,4.0
+SURV-20260291,05/26/2026,Faith Chepkoech,rift valley ,Wetland Buffer,148.6,,4.28,3.1 mg/kg,3.0
+SURV-20260097,2026-02-13,Kevin Mutua,Eastern Mau,Forest Edge,265.0,18.17,3.25,28.3,4.0
+SURV-20260539,2026/04/08,SARAH O'CONNOR,Western,Forest Edge,233.3,16.37,3.88,5.2,4.0
+SURV-20260951,2026/01/17,Mercy Nekesa,Central Highlands,Forest-Edge,318.0,17.27,4.07,9.9,5.0
+SURV-20260179,06/12/2026,Faith Chepkoech,Eastern Mau,Forest Edge,316.9g,18.86,,11.7,4.0
+SURV-20260889,01/03/2026,Grace Wanjiku,Westrn,Forest Edge,317.8,16.52,3.5,10.3,4.0
+SURV-20260244,2026-04-27,brian   kiprop,Eastern Mau,Forest Edge,297.5,18.58,5.05,16.9,4.0
+SURV-20260595,2026/02/27,Sarah O'Connor,Western,Forest Edge,177.2,18.16,4.2,21.8,4.0
+SURV-20260433,2026-05-29,David Ochieng,Eastern Mau,Agroforestry,179.5,19.64,5.0,12.3,5.0
+SURV-20260698,04/17/2026,David Ochieng,Westrn,forest edge,290.0g,14.46,3.2,34.6,4.0
+SURV-20260849,2026-05-28,mARY aTIENO,Rift Valley,Deep Forest,148.1,20.13,3.41,12.3,4.0
+SURV-20260216,2026-02-19,David Ochieng,Rift Valley,Forest Edge,missing,17.58,4.1,13.6,5.0
+SURV-20260032,02/10/2026,David Ochieng, NYANZA ,Agroforestry,251.6,17.35,3.81,20.1,3.0
+SURV-20260949,2026-06-20,Grace Wanjiku,Eastern Mau,Wetland Buffer,327.4,,3.94,14.8,2.0
+SURV-20260108,2026-04-30,Mercy Nekesa,Rift Valley,Wetland Buffer,319.3,17.98,4.1,2.6,
+SURV-20260875,2026-05-06,Brian Kiprop,Central Highlands,Forest Edge,258.8,,4.03,4.9,4.0
+SURV-20260812,2026/06/08,peter kamau,Rift Valley,Wetland Buffer,404.0,118.0,4.33,22.4,4.0
+SURV-20260579,2026-06-10,David Ochieng,Central,Forest Edge,173.3,17.48,4.11,4.1,1.0
+SURV-20260568,2026-02-14,Peter Kamau,Eastern Mau,Forest Edge,236.6,14.97,3.88,22.6 mg/kg,
+SURV-20260293,2026/06/21,Brian Kiprop,Nyanza,Agroforestry,217.4,18.6,4.27,22.7,4.0
+SURV-20260532,2026-01-30,Grace Wanjiku,Eastern Mau,agroforestry ,277.0,19.67,3.66,13.9,4.0
+SURV-20260546,01/10/2026,Mary Atieno,Rift Valley,Agroforestry,312.6g,19.24,4.5,5.0,5.0
+SURV-20260921,2026-06-07,Samuel Ng'ang'a,Rift Valley,Wetland Buffer,230.8g,14.45,3.45,15.2,5.0
+SURV-20260424,2026-04-15,Peter Kamau,Rift Valley,Forest Edge,215.8,19.4,3.23,7.0,3.0
+SURV-20260405,03/31/2026,david   ochieng,Eastern Mau,Deep Forest,N/A,16.91,4.5,24.3 mg/kg,1.0
+SURV-20260552,2026-03-12,kevin mutua,Rift Valley,agroforestry ,298.1,17.91,4.46,6.6,1.0
+SURV-20260530,2026-06-15,Mercy Nekesa,Eastern Mau,Agroforestry,177.7,19.86,3.62,14.3,4.0
+SURV-20260524,2026-05-29,david ochieng,Western,Agroforestry,265.0,16.62,3.26,44.0 mg/kg,5.0
+SURV-20260372,2026-04-30,SAMUEL NG'ANG'A,Central Highlands,Forest Edge,419.9,17.82,4.78,24.6,5.0
+SURV-20260245,2026-04-24,kEVIN mUTUA,RIFT VALLEY,Agroforestry,259.7,18.44,4.73,1.1,4.0
+SURV-20260290,2026-03-27,PETER KAMAU,Nyanza,Forest-Edge,158.6,24.01,4.71,22.7 mg/kg,5.0
+SURV-20260452,2026-06-16,Grace Wanjiku,Nyanza,Deep Forest,246.0,19.17,4.79,39.3,4.0
+SURV-20260961,2026-01-28,Kevin Mutua,Nyanza,Deep Forest,191.9,16.22,4.63,13.4,4.0
+SURV-20260468,2026-04-18,Samuel Ng'ang'a,Eastern Mau,Agroforestry,271.9,17.71,3.96,26.2,4.0
+SURV-20260238,2026/03/19,David Ochieng,Rift Valley,Forest Edge,308.5,19.82,4.43,10.8,4.0
+SURV-20260322,2026-01-20,Faith Chepkoech,Rift Valley,Forest Edge,229.6g,16.3,4.45,4.5,4.0
+SURV-20260299,2026-02-21,  mary atieno ,Nyanza,Forest Edge,333.0,19.14,3.39,14.1,5.0
+SURV-20260629,01-Apr-2026,Samuel Ng'ang'a,Eastern Mau,Forest Edge,256.2,16.41,5.22,7.5,4.0
+SURV-20260395,2026-05-10,faith   chepkoech,Western,agroforestry ,253.5,18.7,3.73,23.3,1.0
+SURV-20260266,04/15/2026,Grace Wanjiku,Western,Forest Edge,306.4,13.92,3.83,N/A,4.0
+SURV-20260087,2026-01-18,Kevin Mutua,Western,Agroforestry,137.5,17.81,4.5,N/A,5.0
+SURV-20260762,2026-04-10,Brian Kiprop,Eastern Mau,Wetland Buffer,320.6,17.57,4.4,16.7,3.0
+SURV-20260431,2026-01-16,Brian Kiprop,Central Highlands,deep forest,198.9,16.67,3.95,13.5,4.0
+SURV-20260347,2026-06-28,Kevin Mutua,Rift Valley,Wetland Buffer,228.0,15.98,4.99,11.8,4.0
+SURV-20260169,03/02/2026,  mercy nekesa ,Western,forest edge,N/A,18.12,4.82,null,6.0
+SURV-20260060,2026-05-03,Samuel Ng'ang'a,Nyanza,Forest Edge,246.8,17.22,3.85,25.7,4.0
+SURV-20260368,02/26/2026,Brian Kiprop,Eastern Mau,Agroforestry,280.3,16.96,3.76,15.4,4.0
+SURV-20260371,2026/03/02,Kevin Mutua,Eastern Mau,Agroforestry,303.7,16.67,4.64,15.8,3.0
+SURV-20260967,2026/04/19,  samuel ng'ang'a ,Nyanza,Forest Edge,267.7,16.95,4.3,27.1 mg/kg,4.0
+SURV-20260274,2026-06-22,PETER KAMAU,Nyanza,Deep Forest,276.4,17.82,3.44,14.9,4.0
+SURV-20260674,2026-01-18,Sarah O'Connor,Eastern Mau,Agroforestry,159.4,15.79,4.0,12.6,5.0
+SURV-20260089,2026-05-19,Peter Kamau,RIFT VALLEY,Deep Forest,332.6,18.49,4.59,14.3,2.0
+SURV-20260709,03/27/2026,Faith Chepkoech,western ,forest edge,341.6,16.63,3.26,16.1,4.0
+SURV-20260919,2026-02-15,  brian kiprop ,Nyanza,Forest Edge,209.2,17.42,4.58,7.5,5.0
+SURV-20260537,2026-03-24,David Ochieng,Western,Deep Forest,301.5,16.25,4.52,4.5,3.0
+SURV-20261000,2026-04-03,Faith Chepkoech,Rift Valley,Forest Edge,269.3,21.09,3.99,24.3,4.0
+SURV-20260924,2026-01-27,Brian Kiprop,RIFT VALLEY,Deep Forest,186.8,15.01,4.45,25.4,5.0
+SURV-20260335,2026-03-24,Mary Atieno,Central Highlands,Agroforestry,N/A,18.45,,27.3,5.0
+SURV-20260708,2026-04-14,Mercy Nekesa,Rift Valley,Forest Edge,164.4,20.69,3.91,25.7,5.0
+SURV-20260955,2026-05-22,Mercy Nekesa,Central Highlands,Agroforestry,227.3,20.83,4.99,36.5,4.0
+SURV-20260502,2026-04-28,Faith Chepkoech,Central Highlands,Deep Forest,179.6,21.43,3.68,40.4 mg/kg,4.0
+SURV-20260757,2026-05-13,samuel ng'ang'a, eastern mau ,Wetland Buffer,324.3,16.67,3.7,17.4 mg/kg,3.0
+SURV-20260281,2026-02-19,sarah o'connor,Rift Valley,Agroforestry,193.6,17.55,3.9,18.8 mg/kg,5.0
+SURV-20260514,2026-05-27,Samuel Ng'ang'a,Nyanza Region,Forest Edge,226.8,18.61,3.38,10.2,
+SURV-20260784,2026-01-22,Mercy Nekesa,Eastern Mau,AGROFORESTRY,292.3,19.45,4.1,11.1,4.0
+SURV-20260114,2026-03-24,  faith chepkoech ,central highlands,Agroforestry,276.7,,4.51,20.9,4.0
+SURV-20260343,2026-04-22,david   ochieng,Rift Valley,Deep Forest,187.7,17.06,3.27,15.7,5.0
+SURV-20260050,2026-05-21,David Ochieng, eastern mau ,Forest Edge,239.2,17.12,3.33,14.0,4.0
+SURV-20260893,2026-04-05,kevin   mutua,Nyanza,AGROFORESTRY,235.9,16.56,4.33,44.2,2.0
+SURV-20260142,08-Feb-2026,Samuel Ng'ang'a,Western,Agroforestry,319.7,15.49,4.66,17.2,5.0
+SURV-20260894,26-Jun-2026,  sarah o'connor ,Eastern Mau,Agroforestry,297.0,16.94,4.53,41.5,3.0
+SURV-20260077,2026-03-01,Sarah O'Connor,Rift Valley,Wetland Buffer,290.7,20.02,4.24,28.2,4.0
+SURV-20260011,2026-04-05,  faith chepkoech ,Nyanza,Forest Edge,233.9,19.14,3.76,11.0,3.0
+SURV-20260918,2026-05-22,Brian Kiprop,Nyanza,Wetland Buffer,282.5,17.19,4.55,7.3,5.0
+SURV-20260954,2026-03-19,Brian Kiprop,Central,Wetland Buffer,196.0,18.23,4.27,25.3,4.0
+SURV-20260878,2026-05-15,Kevin Mutua,RIFT VALLEY,Agroforestry,264.7g,17.93,4.95,12.4,5.0
+SURV-20260185,2026-03-31,Brian Kiprop,Eastern-Mau,AGROFORESTRY,241.6,19.65,4.01,N/A,4.0
+SURV-20260219,2026-03-22,Kevin Mutua,Nyanza,Wetland Buffer,200.0,,4.06,56.2 mg/kg,5.0
+SURV-20260199,2026-03-03,Kevin Mutua,Eastern Mau,Forest Edge,213.2,16.34,4.11,40.4,4.0
+SURV-20260454,01/05/2026,Faith Chepkoech,Central Highlands,Deep Forest,248.7,17.26,3.54,27.6,4.0
+SURV-20260352,09-Jan-2026,samuel   ng'ang'a,Western,Wetland Buffer,209.3,17.02,4.23,27.7,5.0
+SURV-20260738,2026-03-02,Grace Wanjiku,Eastern Mau,Agroforestry,276.8,12.93,3.85,20.3,1.0
+SURV-20260844,2026-01-07,  kevin mutua ,Central Highlands,Forest Edge,200.1,16.18,4.15,21.5,4.0
+SURV-20260077,2026-03-01,Sarah O'Connor,Rift Valley,Wetland Buffer,290.7,20.02,4.24,28.2,4.0
+SURV-20260295,2026-04-09,Mercy Nekesa,Rift Valley,Forest Edge,246.5,21.51,3.98,33.3,1.0
+SURV-20260381,2026-01-01,MERCY NEKESA,Rift Valley,Deep Forest,257.6,18.27,4.02,14.1,3.0
+SURV-20260140,2026-03-20,Mary Atieno,Nyanza,Deep Forest,163.6,17.5,,31.9,4.0
+SURV-20260783,2026-01-23,Grace Wanjiku, eastern mau ,Agroforestry,202.7,20.91,3.99,11.6,4.0
+SURV-20260576,2026-03-09,Samuel Ng'ang'a,Eastern Mau,agroforestry ,280.0,16.06,4.18,16.3,5.0
+SURV-20260214,2026-03-22,kevin   mutua,Rift valley,agro-forestry,296.0,17.98,4.81,21.8,5.0
+SURV-20260668,04-Jun-2026,  peter kamau ,Eastern Mau,Forest Edge,303.3,19.21,4.86,null,5.0
+SURV-20260232,2026-06-04,sarah   o'connor,Nyanza,Deep Forest,214.5,17.37,3.69,6.3,3.0
+SURV-20260981,2026/04/17,Peter Kamau,Western,Agroforestry,177.4g,15.73,4.03,11.9,6.0
+SURV-20260695,2026-01-17,David Ochieng,Nyanza,Wetland Buffer,199.1,19.3,2.12,29.1,4.0
+SURV-20260978,2026-04-14,Samuel Ng'ang'a,CENTRAL HIGHLANDS,Deep Forest,324.4,16.33,4.83,28.5,4.0
+SURV-20260869,2026-03-22,Grace Wanjiku,RIFT VALLEY,Wetland Buffer,208.8,,3.47,11.1,4.0
+SURV-20260596,2026-05-25,David Ochieng,Nyanza,Wetland,165.3,16.46,4.0,24.2,4.0
+SURV-20260715,2026-06-15,Peter Kamau,Rift Valley,Wetland Buffer,228.4,16.35,,36.3,2.0
+SURV-20260754,2026-06-18,Samuel Ng'ang'a,Western,Forest Edge,183.3,15.36,4.79,7.2,5.0
+SURV-20260102,2026-02-05,BRIAN KIPROP,Rift Valley,Forest Edge,310.0,,4.56,7.6,4.0
+SURV-20260406,2026-04-01,David Ochieng,Eastern Mau,Forest Edge,190.7,17.86,4.24,14.0,3.0
+SURV-20260899,2026-01-13,Sarah O'Connor,Eastern Mau,Agroforestry,367.9,14.1,4.19,12.7,3.0
+SURV-20260786,2026-04-16,Faith Chepkoech,Western,Deep Forest,275.0,18.35,4.57,9.5,1.0
+SURV-20260079,2026-04-12,Brian Kiprop,Nyanza,Forest Edge,230.6,18.29,3.53,20.0,2.0
+SURV-20260665,2026-04-18,Mary Atieno,Central Highlands,Agroforestry,218.6,18.43,3.78,12.8,3.0
+SURV-20260592,2026-06-12,Samuel Ng'ang'a,Eastern Mau,Wetland Buffer,199.4,19.77,4.03,7.0,2.0
+SURV-20260853,2026-06-23,Brian Kiprop,Rift Valley,Deep Forest,9999.0,14.84,4.9,29.6,4.0
+SURV-20260084,2026-05-30,mARY aTIENO,Western,Forest Edge,215.3,20.67,3.68,13.8,3.0
+SURV-20260833,2026-03-23,Mary Atieno,Rift Valley,Agroforestry,314.3,18.5,4.16,5.1,4.0
+SURV-20260946,2026/01/22,David Ochieng,Central Highlands,Agroforestry,178.4g,18.79,4.68,24.7,2.0
+SURV-20260877,2026-04-08,Faith Chepkoech,Eastern Mau,Forest Edge,272.2,17.67,3.65,9.6,3.0
+SURV-20260024,2026-06-16,KEVIN MUTUA,rift valley ,forest edge,279.2g,16.36,4.14,11.6,4.0
+SURV-20260200,2026-06-23,Peter Kamau,Nyanza,Deep Forest,252.9,18.46,4.11,14.6,5.0
+SURV-20260333,2026-02-25,Brian Kiprop,Rift Valley,Deep Forest,271.7,16.89,4.05,30.0,4.0
+SURV-20260040,2026-04-24,kevin   mutua,Eastern Mau,DEEP FOREST,248.3,18.25,4.55,9.0,4.0
+SURV-20260031,2026-03-23,brian   kiprop,Nyanza,forest edge,209.5,16.94,3.88,8.3,5.0
+SURV-20260855,21-Feb-2026,David Ochieng,Western,Deep Forest,252.3,17.82,3.69,36.1,3.0
+SURV-20260055,2026-03-31,Grace Wanjiku,Eastern Mau,Forest Edge,337.2,18.64,4.22,ND,5.0
+SURV-20260523,04-Feb-2026,David Ochieng,Western,Agroforestry,-12.5,22.49,4.36,52.4,4.0
+SURV-20260137,19-Apr-2026,Sarah O'Connor,Rift Valley,Forest Edge,203.5,13.59,4.65,39.8 mg/kg,4.0
+SURV-20260520,17-Apr-2026,Brian Kiprop,Eastern Mau,Forest Edge,356.7,15.25,4.89,19.9 mg/kg,3.0
+SURV-20260329,2026-01-26,Peter Kamau,EASTERN MAU,Agroforestry,189.9,19.93,4.51,28.3,4.0
+SURV-20260549,2026-04-03,BRIAN KIPROP,Rift Valley,Forest Edge,298.9,17.72,3.86,24.0,
+SURV-20260004,2026-03-20,Kevin Mutua,Eastern Mau,Deep Forest,152.8,20.08,4.22,25.6 mg/kg,3.0
+SURV-20260287,2026-01-29,Mercy Nekesa,Rift Valley,Wetland Buffer,305.1,17.07,4.37,11.5,5.0
+SURV-20260480,2026-01-20,Brian Kiprop,rift valley ,Wetland,257.1g,19.22,3.86,13.3,4.0
+SURV-20260986,2026-04-28,Sarah O'Connor,Central Highlands,Forest Edge,262.2,18.33,4.3,4.1,5.0
+SURV-20260860,2026-05-25,Sarah O'Connor,E. Mau,Agroforestry,229.4,19.19,3.9,11.6,5.0
+SURV-20260209,2026-02-17,  faith chepkoech ,Eastern Mau,Forest Edge,416.7,24.36,2.81,22.2,4.0
+SURV-20260159,01-Apr-2026,Samuel Ng'ang'a,Rift Valley,agroforestry ,213.4,17.92,4.32,14.4,4.0
+SURV-20260059,2026-05-14,Brian Kiprop,Rift Valley,Forest Edge,339.5,15.84,4.07,16.2,4.0
+SURV-20260064,24-Jun-2026,Sarah O'Connor,Nyanza,Forest Edge,-12.5,19.72,3.95,19.2,1.0
+SURV-20260959,2026-06-24,peter kamau,Western, FOREST EDGE ,172.3,15.01,4.87,32.5,4.0
+SURV-20260319,2026-06-18,Brian Kiprop,Nyanza,Agroforestry,9999.0,104.5,4.74,41.4,2.0
+SURV-20260101,05/30/2026,brian   kiprop,Eastern Mau,deep forest,269.6,18.93,4.08,27.5,4.0
+SURV-20260492,2026-06-06,  brian kiprop ,Western,Agroforestry,9999.0,15.89,4.42,4.4,4.0
+SURV-20260320,2026-05-19,Samuel Ng'ang'a,Western,Wetland Buffer,172.7,18.72,4.87,12.5,5.0
+SURV-20260848,2026-01-10,Mary Atieno,Nyanza,Forest Edge,270.6g,17.14,3.97,3.4,4.0
+SURV-20260971,2026-02-23,Kevin Mutua,Rift Valley,Agroforestry,237.3,18.15,4.16,42.1,4.0
+SURV-20260371,2026/03/02,Kevin Mutua,Eastern Mau,Agroforestry,303.7,16.67,4.64,15.8,3.0
+SURV-20260443,24-Jan-2026,Mercy Nekesa,Eastern Mau,Forest Edge,216.5,13.61,4.5,15.9,3.0
+SURV-20260963,2026-06-01,David Ochieng, NYANZA ,Forest Edge,162.1g,17.63,4.0,9.6,5.0
+SURV-20260597,2026-04-15,Peter Kamau,Eastern Mau,Forest Edge,243.8,20.52,4.08,9.5,4.0
+SURV-20260334,2026-05-30,Kevin Mutua,Central Highlands,Forest Edge,98.8,16.28,3.42,26.0,4.0
+SURV-20260785,2026-03-28,Sarah O'Connor,Eastern Mau,Forest Edge,274.5,17.12,3.89,10.1,4.0
+SURV-20260067,2026-06-12,Mercy Nekesa,Rift Valley,Agroforestry,231.6,15.42,3.7,26.1,4.0
+SURV-20260801,03-Jan-2026,Grace Wanjiku,Nyanza,Wetland Buffer,229.4,13.54,4.12,21.4,1.0
+SURV-20260068,2026-03-08,Peter Kamau,Nyanza,Wetland Buffer,318.7,18.28,3.98,7.0,3.0
+SURV-20260738,2026-03-02,Grace Wanjiku,Eastern Mau,Agroforestry,276.8,12.93,3.85,20.3,1.0
+SURV-20260013,05/13/2026,Faith Chepkoech,RiftValley,Forest Edge,262.5,17.7,4.95,8.7,2.0
+SURV-20260310,2026-01-20,Kevin Mutua,Central Highlands,WETLAND BUFFER,264.3,15.81,4.45,10.7,
+SURV-20260882,2026-06-03,Faith Chepkoech,Nyanza,Forest Edge,313.2,18.13,4.45,26.2,4.0
+SURV-20260744,18-Feb-2026,Grace Wanjiku,Central Highlands,DEEP FOREST,192.4g,18.53,3.36,19.8,4.0
+SURV-20260261,23-May-2026,Faith Chepkoech,Eastern-Mau,Deep Forest,185.1,15.89,4.36,17.1,5.0
+SURV-20260586,2026-06-16,Samuel Ng'ang'a,Central Highlands,Agroforestry,250.7,17.25,4.47,15.8 mg/kg,4.0
+SURV-20260685,2026-01-31,Samuel Ng'ang'a,E. Mau,Forest Edge,211.4,15.89,4.05,16.0,4.0
+SURV-20260779,2026-02-18,Samuel Ng'ang'a,Rift Valley,Forest Edge,286.8,16.73,2.69,7.4,3.0
+SURV-20260412,2026-02-11,mary atieno,Central Highlands,Wetland Buffer,169.2,16.74,4.06,46.8,4.0
+SURV-20260337,2026-06-23,PETER KAMAU,Eastern Mau,Wetland Buffer,205.0,17.45,3.76,25.8,1.0
+SURV-20260907,2026-03-16,Faith Chepkoech,rift valley ,Wetland Buffer,240.7,18.57,3.46,17.2,4.0
+SURV-20260618,2026/02/17,Mary Atieno,Nyanza,Wetland Buffer,209.2,19.69,4.42,48.1,2.0
+SURV-20260704,2026-01-31,David Ochieng,Nyanza,Deep Forest,235.5,11.83,4.3,26.4,3.0
+SURV-20260661,2026-02-01,Peter Kamau,Eastern Mau,Deep Forest,274.6,17.24,4.28,14.0,4.0
+SURV-20260507,2026-04-06,Mercy Nekesa,Nyanza,WETLAND BUFFER,355.9,15.97,4.32,19.0,3.0
+SURV-20260631,2026-05-13,Mary Atieno,Rift Valley,Forest Edge,240.7g,17.37,3.5,36.7,5.0
+SURV-20260257,2026-05-02,faith   chepkoech,Western,Wetland Buffer,175.1g,21.83,3.63,44.3,4.0
+SURV-20260003,2026-04-28,Mary Atieno,Eastern Mau,Wetland Buffer,99.3g,18.2,3.8,28.0 mg/kg,3.0
+SURV-20260463,2026-05-15,grace   wanjiku,Eastern Mau,Forest Edge,283.1g,18.28,4.38,59.3 mg/kg,4.0
+SURV-20260540,2026-01-04,peter   kamau,Rift valley,Agroforestry,310.3,21.19,4.31,13.0,5.0
+SURV-20260947,2026-06-25,David Ochieng,Eastern Mau,Forest-Edge,266.3,15.71,4.62,6.8 mg/kg,3.0
+SURV-20260850,2026-04-20,DAVID OCHIENG,Western,Agroforestry,198.0,16.18,3.57,16.8,3.0
+SURV-20260297,02-Jun-2026,Faith Chepkoech,Eastern Mau,Deep_Forest,170.1,19.52,3.96,30.6,4.0
+SURV-20260486,2026-02-11,Kevin Mutua,Eastern Mau,Agroforestry,257.5,18.5,3.98,10.1,3.0
+SURV-20260809,2026-03-12,gRACE wANJIKU,Rift Valley,Forest Edge,208.3,17.59,4.61,26.5,4.0
+SURV-20260476,2026-05-22,Samuel Ng'ang'a,Rift Valley,Forest Edge,277.1,17.69,3.61,13.2,4.0
+SURV-20260803,2026-04-03,Brian Kiprop,Eastern Mau,Forest Edge,225.5,17.79,3.26,13.1,5.0
+SURV-20260505,2026-02-19,Mary Atieno,Western,Forest Edge,255.5,19.35,4.07,9.3,5.0
+SURV-20260746,2026-03-07,mercy   nekesa,Nyanza,Deep Forest,,16.01,4.2,13.7,4.0
+SURV-20260603,2026-05-14,Kevin Mutua,Nyanza,Agroforestry,176.5,18.5,3.58,22.8,4.0
+SURV-20260508,2026-02-14,Brian Kiprop,Rift Valley,Wetland Buffer,359.0,118.0,4.1,52.1,3.0
+SURV-20260567,02/11/2026,Mercy Nekesa,Eastern Mau,Forest Edge,282.7g,16.85,3.75,23.0,3.0
+SURV-20260446,2026-04-30,Grace Wanjiku,Nyanza,Agroforestry,196.9,16.9,3.99,2.9,4.0
+SURV-20260845,2026-01-01,Sarah O'Connor,Eastern Mau,Forest Edge,275.3,15.32,4.18,17.4,4.0
+SURV-20260248,2026-03-16,  brian kiprop ,Eastern-Mau,Agroforestry,195.7,20.09,3.8,36.5,3.0
+SURV-20260561,2026-04-07,Faith Chepkoech,Central Highlands,Agroforestry,263.3,15.96,3.85,52.3,4.0
+SURV-20260768,2026-03-28,Brian Kiprop,Eastern Mau,Deep Forest,247.2,19.31,3.97,19.7,5.0
+SURV-20260211,2026-02-17,Peter Kamau,Western,Wetland Buffer,264.0,17.08,4.59,42.9,2.0
+SURV-20260987,2026-04-21,kEVIN mUTUA,Eastern Mau,Forest Edge,271.7,19.65,3.97,12.3,3.0
+SURV-20260278,2026-05-21,Sarah O'Connor,Eastern Mau,Forest Edge,252.3,17.86,4.27,9.8 mg/kg,2.0
+SURV-20260412,2026-02-11,mary atieno,Central Highlands,Wetland Buffer,169.2,16.74,4.06,46.8,4.0
+SURV-20260328,2026-01-07,grace   wanjiku,Nyanza,Forest Edge,255.9g,18.35,4.34,22.2,4.0
+SURV-20260107,2026-05-21,Faith Chepkoech,Eastern Mau,Deep Forest,246.0,17.47,3.59,12.0,4.0
+SURV-20260591,25-May-2026,Sarah O'Connor,Eastern Mau,Deep Forest,162.8,17.94,4.48,16.0,4.0
+SURV-20260056,2026-01-08,Mercy Nekesa,Nyanza,Agroforestry,262.2,20.07,3.88,29.8,2.0
+SURV-20260121,2026-03-21,Grace Wanjiku,Nyanza,Forest Edge,245.8,16.77,3.77,46.3,3.0
+SURV-20260414,01/24/2026,Sarah O'Connor,Central Highlands,Agroforestry,264.1,16.1,3.57,14.0,6.0
+SURV-20260026,2026-04-26,gRACE wANJIKU,Rift Valley,Agroforestry,260.1,16.61,4.37,15.0,3.0
+SURV-20260073,2026-03-25,Sarah O'Connor,rift valley ,Forest Edge,224.6,17.22,3.38,54.5,5.0
+SURV-20260332,2026-03-08,  sarah o'connor ,Rift valley,Agroforestry,223.0,16.52,3.66,8.0,4.0
+SURV-20260045,2026-01-13,SARAH O'CONNOR,Eastern Mau,WETLAND BUFFER,243.1,17.32,4.35,5.9,5.0
+SURV-20260308,2026-04-10,faith chepkoech,Nyanza,Agroforestry,311.3,17.86,4.48,17.4,5.0
+SURV-20260324,2026-06-14,Kevin Mutua,Western,Forest Edge,214.4,14.5,4.32,19.3,5.0
+SURV-20260875,2026-05-06,Brian Kiprop,Central Highlands,Forest Edge,265.0,,4.03,4.9,5.0
+SURV-20260614,2026-03-11,Peter Kamau,Rift Valley,Deep Forest,338.3,12.68,4.87,20.1,4.0
+SURV-20260366,2026/04/04,grace   wanjiku,Rift Valley,Deep Forest,225.7,20.99,4.38,12.9 mg/kg,3.0
+SURV-20260534,2026-02-21,david ochieng,Nyanza,Forest Edge,324.9g,17.78,4.46,5.2,2.0
+SURV-20260612,2026-03-25,David Ochieng,Western,Deep Forest,235.3,,4.07,20.5,6.0
+SURV-20260307,2026-02-24,Faith Chepkoech,Nyanza,Agroforestry,186.7,19.02,4.02,17.0,4.0
+SURV-20260503,2026-06-23,Faith Chepkoech,Rift Valley,Wetland Buffer,265.0,19.41,3.8,null,5.0
+SURV-20260693,2026-06-17,pETER kAMAU,Eastern Mau,WETLAND BUFFER,361.2,18.54,4.65,14.3,5.0
+SURV-20260977,2026-01-18,Mercy Nekesa,Rift Valley,Deep Forest,167.7,17.62,4.72,10.0,4.0
+SURV-20260974,2026-03-27,Samuel Ng'ang'a,Rift Valley,Wetland Buffer,162.3,19.29,4.12,25.7,5.0
+SURV-20260459,2026-06-01,faith   chepkoech,Central Highlands,Forest Edge,155.0,20.23,3.46,14.0,5.0
+SURV-20260634,2026-03-10,Kevin Mutua,Nyanza,Agroforestry,289.5,11.96,4.7,27.6,2.0
+SURV-20260210,2026-05-21,mERCY nEKESA,Rift Valley,Forest Edge,237.5,18.34,3.88,54.9,4.0
+SURV-20260923,2026-03-22,kEVIN mUTUA,Rift Valley,Forest Edge,147.0,20.1,3.98,57.0,5.0
+SURV-20260948,2026-01-25,Mercy Nekesa,Central Highlands,Deep Forest,223.1,16.77,4.61,36.7,1.0
+SURV-20260389,2026-06-10,Kevin Mutua,Central Highlands,Deep Forest,232.8,17.99,3.41,19.6,5.0
+SURV-20260984,04/27/2026,Sarah O'Connor,Eastern Mau,Agroforestry,232.6,14.51,4.13,1.3,4.0
+SURV-20260410,2026-01-03,Faith Chepkoech,Nyanza,Wetland Buffer,342.8,17.65,4.15,16.6,4.0
+SURV-20260061,2026-06-16,Sarah O'Connor,Central Highlands,Wetland Buffer,N/A,16.49,3.8,11.7,3.0
+SURV-20260362,2026-06-10,  grace wanjiku ,Rift Valley,forest edge,217.9g,17.94,4.15,33.3,4.0
+SURV-20260993,02/05/2026,FAITH CHEPKOECH,Rift Valley,Forest Edge,298.9,19.93,3.67,9.7,4.0
+SURV-20260093,2026-06-01,Kevin Mutua, eastern mau ,Agroforestry,missing,15.97,2.92,12.2,4.0
+SURV-20260654,25-May-2026,Mary Atieno,Eastern Mau,DEEP FOREST,193.7,18.76,3.85,8.4,5.0
+SURV-20260870,2026-01-08,Sarah O'Connor,Western,Forest Edge,237.9,17.77,4.42,ND,2.0
+SURV-20260527,2026-06-16,Samuel Ng'ang'a,RIFT VALLEY,Wetland Buffer,292.5,,4.5,7.3,5.0
+SURV-20260714,2026-05-18,Sarah O'Connor,western ,Forest Edge,328.3,17.69,3.42,13.0,4.0
+SURV-20260496,16-Mar-2026,brian kiprop,Nyanza,Agroforestry,353.2,17.44,4.55,15.1,1.0
+SURV-20260707,2026-01-02,Mercy Nekesa,Eastern Mau,Wetland Buffer,176.0g,16.65,4.36,13.5,4.0
+SURV-20260957,2026-03-14,mary atieno,nyanza,Forest Edge,210.1,20.04,3.99,10.0,3.0
+SURV-20260651,2026-03-30,DAVID OCHIENG,E. Mau,Wetland Buffer,246.6g,20.25,3.63,35.1,4.0
+SURV-20260440,2026-03-13,Mercy Nekesa,Central Highlands,Deep Forest,168.8,15.64,4.07,20.4,1.0
+SURV-20260763,2026-06-20,grace   wanjiku,Eastern Mau,forest edge,206.6,18.49,5.09,15.6,3.0
+SURV-20260859,01-May-2026,mARY aTIENO,Eastern Mau,Deep Forest,335.2,11.89,4.11,16.6,5.0
+SURV-20260910,2026-01-17,Mercy Nekesa,Western,Agroforestry,266.3,14.88,4.09,null,3.0
+SURV-20260531,2026-04-18,Grace Wanjiku,RIFT VALLEY,Agroforestry,174.0,16.63,4.04,26.9,4.0
+SURV-20260300,2026-01-04,Grace Wanjiku,rift valley ,Deep Forest,190.9,15.97,3.86,34.8,4.0
+SURV-20260678,2026/01/16,Brian Kiprop,Rift Valley,DEEP FOREST,285.5,17.99,4.51,32.9,5.0
+SURV-20260183,2026-03-31,peter   kamau,Eastern Mau,Deep Forest,291.2,16.64,4.36,31.6,4.0
+SURV-20260653,2026-02-06,Grace Wanjiku,Eastern Mau,Deep Forest,361.8,18.69,4.17,14.1,5.0
+SURV-20260276,2026/03/28,Sarah O'Connor,Rift Valley,Forest Edge,306.1,19.93,,26.4,4.0
+SURV-20260111,2026-02-19,PETER KAMAU,Eastern Mau,Agroforestry,222.9,15.06,3.29,47.5,2.0
+SURV-20260351,2026-04-06,Grace Wanjiku,Western,Forest Edge,321.7,16.92,4.51,13.8,2.0
+SURV-20260550,2026-05-03,Grace Wanjiku,Eastern Mau,forest edge,303.6,18.62,4.11,45.6,5.0
+SURV-20260577,2026-06-16,Mary Atieno,Western,Deep Forest,193.0,18.95,4.29,10.9,4.0
+SURV-20260421,2026-06-16,Mercy Nekesa,Nyanza, FOREST EDGE ,205.7,15.02,3.73,9.8,4.0
+SURV-20260756,2026-03-20,Samuel Ng'ang'a,Nyanza,Deep Forest,394.5,,,36.6,
+SURV-20260627,2026-03-02,Mary Atieno,Rift Valley,Agroforestry,204.6,15.41,3.5,27.1,4.0
+SURV-20260262,2026-01-31,Mercy Nekesa,Rift Valley,Wetland Buffer,243.6,20.23,4.74,18.9,5.0
+SURV-20260441,2026-06-25,Sarah O'Connor,Eastern Mau,Wetland,217.9,21.17,3.82,11.7,3.0
+SURV-20260544,2026-02-01,Mary Atieno,Eastern Mau,Forest Edge,132.4,18.29,3.7,18.8,2.0
+SURV-20260799,2026-02-26,Brian Kiprop,Nyanza,Deep Forest,288.6,17.25,4.11,42.8,
+SURV-20260138,2026/01/06,Samuel Ng'ang'a,rift valley ,Deep Forest,297.2,17.38,3.88,32.4,3.0
+SURV-20260637,2026-02-12,David Ochieng,Rift Valley,Agroforestry,296.8,18.65,4.19,28.0,5.0
+SURV-20260821,2026-01-05,Samuel Ng'ang'a,Central Highlands,forest edge,291.7g,15.08,4.62,17.1,4.0
+SURV-20260306,2026-01-26,Peter Kamau,Central Highlands,Forest Edge,300.0,17.65,3.77,12.7,3.0
+SURV-20260793,2026-05-11,Samuel Ng'ang'a,Eastern Mau,Deep Forest,326.3,19.95,4.19,22.2,4.0
+SURV-20260590,2026-06-01,Grace Wanjiku,Eastern Mau,Agroforestry,232.8,17.54,3.74,19.6,5.0
+SURV-20260030,2026-03-21,Samuel Ng'ang'a,Rift Valley,Agroforestry,266.7,,4.21,20.4,4.0
+SURV-20260166,2026/05/27,David Ochieng,Western,Forest Edge,360.7,18.63,3.67,17.9,3.0
+SURV-20260249,2026-05-22,Samuel Ng'ang'a,Western,Agroforestry,167.6,17.95,4.06,8.7,4.0
+SURV-20260658,2026-04-24,Kevin Mutua,Western,Agroforestry,247.3,19.41,4.13,12.1,4.0
+SURV-20260697,2026-05-10,brian   kiprop,Eastern Mau,Deep Forest,284.7,15.84,16.2,12.5,4.0
+SURV-20260458,2026-04-25,Brian Kiprop,Rift Valley,Forest Edge,,18.15,4.82,36.2,2.0
+SURV-20260356,2026-06-28,  brian kiprop ,Eastern Mau,Deep Forest,227.7,17.55,4.52,9.6,4.0
+SURV-20260616,2026-04-26,David Ochieng,EASTERN MAU,agroforestry ,208.2,18.06,4.25,28.1,5.0
+SURV-20260536,2026-01-28,Grace Wanjiku,Rift Valley,AGROFORESTRY,,22.41,4.27,9.8,5.0
+SURV-20260066,2026-02-28,Samuel Ng'ang'a,Central Highlands,Wetland Buffer,295.1,16.57,4.12,44.8,3.0
+SURV-20260716,2026-05-24,Kevin Mutua,Western,Forest Edge,325.2,18.12,3.38,18.3,2.0
+SURV-20260908,2026-02-01,David Ochieng,Eastern Mau,Forest Edge,173.9,18.16,3.84,14.2,3.0
+SURV-20260255,2026-04-29,Peter Kamau,E. Mau,Wetland Buffer,210.2g,17.1,4.1,36.4,4.0
+SURV-20260731,2026-05-12,SARAH O'CONNOR,Central Highlands,Forest Edge,missing,16.48,4.23,17.5,4.0
+SURV-20260449,2026-04-04,SARAH O'CONNOR,Nyanza,Agroforestry,267.9g,,3.8,30.6 mg/kg,4.0
+SURV-20260222,2026-03-24,Mary Atieno,Eastern Mau,Agroforestry,216.5,16.5,4.4,26.7 mg/kg,5.0
+SURV-20260236,2026/05/10,samuel ng'ang'a,Eastern Mau,Wetland Buffer,-50.0,17.62,4.56,29.2,3.0
+SURV-20260911,2026-05-19,Grace Wanjiku,Eastern Mau,Deep Forest,351.8,15.64,4.32,8.4,4.0
+SURV-20260553,05/30/2026,Mary Atieno,Rift Valley,Agroforestry,309.5,16.58,4.46,9.4,
+SURV-20260363,2026-02-10,Samuel Ng'ang'a,Nyanza,Agroforestry,284.1g,18.66,4.76,52.3,1.0
+SURV-20260598,2026-05-21,Sarah O'Connor,Eastern Mau,Agroforestry,335.9,19.53,3.78,11.7,5.0
+SURV-20260990,2026-05-22,Mercy Nekesa,Eastern Mau,Agroforestry,189.4,18.16,5.32,34.1,3.0
+SURV-20260250,2026-01-08,Mercy Nekesa,Central Highlands,Forest Edge,210.8,15.11,4.07,15.1,5.0
+SURV-20260588,2026-01-18,grace wanjiku, NYANZA ,Forest Edge,210.0,15.79,4.41,24.8,4.0
+SURV-20260905,2026-03-24,SAMUEL NG'ANG'A,Nyanza,Agroforestry,242.4,15.87,3.75,6.9,2.0
+SURV-20260072,2026-02-04,Faith Chepkoech,Nyanza,agro-forestry,235.4g,20.52,4.21,54.6,4.0
+SURV-20260095,11-Jun-2026,Samuel Ng'ang'a,Nyanza,Wetland Buffer,175.3,19.01,4.02,31.0,3.0
+SURV-20260034,2026-04-10,Samuel Ng'ang'a,Central Highlands,Agroforestry,327.5,15.91,3.92,20.1,5.0
+SURV-20260656,2026-04-06,Faith Chepkoech,Rift Valley,wetland buffer,206.0,14.56,4.02,23.4,3.0
+SURV-20260260,16-Apr-2026,  kevin mutua ,Central,Agroforestry,254.7,18.89,4.25,null,4.0
+SURV-20260205,2026/03/24,Peter Kamau,Eastern Mau,Forest Edge,308.6,18.18,4.31,25.7,4.0
+SURV-20260466,2026-06-23,David Ochieng, NYANZA ,Deep Forest,147.8,15.87,3.31,14.1,
+SURV-20260632,2026-02-28,Kevin Mutua,Western,Agroforestry,326.0,18.75,3.75,15.2,4.0
+SURV-20260382,2026-06-18,Faith Chepkoech,Eastern Mau,Forest-Edge,309.8,17.75,4.09,13.8,4.0
+SURV-20260078,2026-02-10,David Ochieng,rift valley ,Forest Edge,379.8g,18.49,4.45,48.6,3.0
+SURV-20260085,24-Apr-2026,Faith Chepkoech,CENTRAL HIGHLANDS,Deep Forest,308.1,19.64,3.87,11.5,5.0
+SURV-20260355,2026-06-24,FAITH CHEPKOECH,Western,Agroforestry,309.0,16.51,3.76,11.2,5.0
+SURV-20260083,2026-01-29,Mercy Nekesa,Central Highlands,Deep Forest,,17.59,3.91,31.9,5.0
+SURV-20260430,09-May-2026,Sarah O'Connor,RIFT VALLEY,Deep Forest,261.9g,17.1,4.97,18.1,5.0
+SURV-20260451,2026-06-22,Faith Chepkoech,Western,deep forest,213.2g,16.49,4.27,ND,4.0
+SURV-20260491,2026/06/17,Faith Chepkoech,Eastern Mau,Wetland Buffer,196.2,16.48,4.08,26.7,5.0
+SURV-20260657,2026-05-18,kEVIN mUTUA,Eastern Mau,Agroforestry,219.9,16.93,3.65,22.9,4.0
+SURV-20260378,2026-05-15,Sarah O'Connor,Western,Agroforestry,222.2g,18.42,3.66,14.6,4.0
+SURV-20260478,2026-01-04,Samuel Ng'ang'a,Central,Forest Edge,129.3g,20.51,41.0,7.8,2.0
+SURV-20260345,2026-06-12,David Ochieng,Central Highlands,Deep Forest,N/A,17.34,3.89,10.3,3.0
+SURV-20260006,2026-06-04,mercy   nekesa,Rift Valley,Wetland Buffer,227.9,17.93,4.41,0.9,3.0
+SURV-20260311,2026-04-30,Mary Atieno,Rift Valley,Wetland Buffer,264.2g,16.37,4.47,25.8,4.0
+SURV-20260498,2026-03-09,Sarah O'Connor,Nyanza,Forest Edge,161.7,17.7,3.42,5.8,2.0
+SURV-20260105,2026-05-24,Samuel Ng'ang'a,Eastern Mau,Agroforestry,244.7,17.77,3.75,52.2 mg/kg,5.0
+SURV-20260098,2026-05-03,  sarah o'connor ,Western,Agroforestry,244.5,15.47,4.62,37.3,5.0
+SURV-20260729,2026/03/29,Brian Kiprop,Eastern Mau,Agroforestry,N/A,17.12,4.21,16.1,4.0
+SURV-20260851,2026/06/26,Grace Wanjiku,Eastern Mau,agro-forestry,324.3,18.4,3.87,26.4,5.0
+SURV-20260315,2026-02-13,mercy nekesa,Eastern Mau,agro-forestry,175.8,18.75,4.57,36.8,2.0
+SURV-20260559,2026-05-23,Mercy Nekesa,Nyanza,Agroforestry,265.0,16.08,3.04,31.9,5.0
+SURV-20260952,02/24/2026,Peter Kamau,Eastern Mau,Deep Forest,208.4,18.64,4.45,31.9,4.0
+SURV-20260282,2026-03-29,Sarah O'Connor,Rift Valley,Forest Edge,305.9,17.57,4.34,16.9,3.0
+SURV-20260267,2026-03-22,Grace Wanjiku,Eastern Mau,Deep Forest,227.0,18.4,4.0,26.5 mg/kg,5.0
+SURV-20260701,2026-04-04,Faith Chepkoech,Central Highlands,Deep Forest,243.0,15.56,4.52,38.3,4.0
+SURV-20260636,2026-05-04,mary atieno,Rift Valley,Agroforestry,277.0,19.02,4.04,9.4,4.0
+SURV-20260494,2026/04/19,Samuel Ng'ang'a,Western,wetland buffer,270.9,104.5,3.79,13.7,4.0
+SURV-20260837,2026-05-26,Mercy Nekesa,Eastern Mau,Agroforestry,291.3,20.84,4.17,17.1,2.0
+SURV-20260960,16-Mar-2026,David Ochieng,Nyanza,Wetland Buffer,121.3,15.71,5.0,7.7,4.0
+SURV-20260573,2026-02-20,Sarah O'Connor, NYANZA ,Deep Forest,340.6,20.84,3.67,21.6,4.0
+SURV-20260119,2026-02-14,Sarah O'Connor,Eastern Mau,Forest Edge,198.6,17.61,4.17,38.1,3.0
+SURV-20260723,2026-06-02,peter kamau,Nyanza,Agroforestry,269.1,17.64,4.02,14.5,3.0
+SURV-20260251,2026-02-02,Faith Chepkoech,Eastern Mau,Agroforestry,281.1,22.28,5.45,21.7,4.0
+SURV-20260482,30-May-2026,Grace Wanjiku,Eastern Mau, FOREST EDGE ,189.2g,17.49,4.71,9.1,3.0
+SURV-20260286,2026/06/18,Grace Wanjiku,Central Highlands,Forest Edge,missing,21.07,4.5,19.3,4.0
+SURV-20260644,2026-03-28,Mary Atieno,Eastern Mau,WETLAND BUFFER,268.7,16.09,4.28,16.6,4.0
+SURV-20260010,2026-01-17,Mary Atieno,RIFT VALLEY,Deep Forest,251.3,16.21,3.98,26.9,3.0
+SURV-20260399,2026-02-20,grace wanjiku,Nyanza,Forest Edge,248.1,15.54,4.28,13.7,3.0
+SURV-20260197,2026-03-03,Sarah O'Connor,E. Mau,Forest Edge,270.3,15.94,4.14,15.9,4.0
+SURV-20260842,2026-04-29,Grace Wanjiku,Nyanza,Agroforestry,310.0g,17.35,5.24,39.1,4.0
+SURV-20260082,2026-03-20,Mercy Nekesa,Central Highlands,Forest Edge,304.3,18.12,4.26,31.8 mg/kg,4.0
+SURV-20260465,2026-01-02,kEVIN mUTUA,Nyanza,Forest Edge,235.7,16.92,4.63,42.7 mg/kg,2.0
+SURV-20260543,2026-02-05,Grace Wanjiku,Rift Valley,forest edge,283.6,18.77,3.62,9.5,4.0
+SURV-20260680,2026-06-18,Mary Atieno,Rift Valley, FOREST EDGE ,218.1,17.0,3.79,22.3,5.0
+SURV-20260240,2026-04-23,Grace Wanjiku,Eastern Mau,Agroforestry,303.7,17.94,3.91,8.0,4.0
+SURV-20260360,2026-05-15,Samuel Ng'ang'a,Eastern Mau,Forest Edge,222.8,16.16,4.25,22.8,3.0
+SURV-20260212,2026-05-10,  sarah o'connor ,western ,Agroforestry,228.1,,3.34,28.7,1.0
+SURV-20260787,2026-01-06,david   ochieng,Rift Valley,Deep Forest,265.4,18.09,4.31,9.7,3.0
+SURV-20260622,2026-03-28,Grace Wanjiku,RIFT VALLEY,Wetland Buffer,301.0,21.18,4.02,16.1,4.0
+SURV-20260529,06/14/2026,Grace Wanjiku, eastern mau ,Deep Forest,172.3g,17.7,4.03,11.8,4.0
+SURV-20260228,2026-04-15,  mercy nekesa ,RIFT VALLEY,Forest Edge,247.2,15.27,4.08,22.8,4.0
+SURV-20260940,2026-04-02,faith chepkoech,Eastern Mau, FOREST EDGE ,223.0,15.23,4.18,31.9 mg/kg,5.0
+SURV-20260571,2026-06-20,Grace Wanjiku,Rift Valley,Forest Edge,9999.0,19.31,3.77,2.0,1.0
+SURV-20260450,2026-02-21,David Ochieng,Eastern Mau,Agroforestry,missing,18.7,,22.5,2.0
+SURV-20260873,2026-01-21,Peter Kamau,central highlands,forest edge,105.6,15.28,3.93,24.4 mg/kg,1.0
+SURV-20260178,01/30/2026,David Ochieng,Rift Valley,Deep Forest,262.9g,,4.02,18.2,
+SURV-20260211,2026-02-17,Peter Kamau,Western,Wetland Buffer,264.0,17.08,4.59,42.9,2.0
+SURV-20260483,2026-02-15,Faith Chepkoech,Nyanza,Forest Edge,253.6,16.15,3.36,13.3,4.0
+SURV-20260448,2026-06-22,Mercy Nekesa,RiftValley,Agroforestry,262.4,21.5,4.65,14.7,5.0
+SURV-20260542,2026-01-10,Faith Chepkoech,Eastern Mau,AGROFORESTRY,178.0,16.51,4.22,41.2,5.0
+SURV-20260391,2026-05-15,Samuel Ng'ang'a,Central,Agroforestry,292.8,18.02,3.72,12.7 mg/kg,4.0
+SURV-20260535,2026-04-14,kevin mutua,Eastern Mau,Wetland Buffer,145.7,17.2,4.76,10.2,3.0
+SURV-20260812,2026/06/08,peter kamau,Rift Valley,Wetland Buffer,404.0,118.0,4.33,22.4,4.0
+SURV-20260008,2026-05-06,Mary Atieno,Rift Valley,Forest Edge,340.3g,18.02,4.27,8.8,4.0
+SURV-20260156,04/30/2026,Mary Atieno,E. Mau,Wetland Buffer,258.5,16.96,3.45,42.8,4.0
+SURV-20260358,2026-06-10,DAVID OCHIENG,Rift Valley,Agroforestry,238.1,16.96,4.32,28.9,4.0
+SURV-20260594,2026-06-26,Grace Wanjiku,Rift Valley,Forest Edge,271.2,17.35,4.3,19.4 mg/kg,3.0
+SURV-20260224,2026-02-06,  peter kamau ,Nyanza,Forest Edge,396.9,18.49,3.81,8.8 mg/kg,3.0
+SURV-20260330,2026-04-10,Samuel Ng'ang'a,Eastern Mau,Agroforestry,268.2,16.91,4.32,11.1,4.0
+SURV-20260689,22-Mar-2026,mercy nekesa,Nyanza,Forest Edge,N/A,17.72,4.19,44.5,5.0
+SURV-20260997,2026-04-05,Mary Atieno,Eastern Mau,Deep Forest,missing,19.81,4.18,N/A,4.0
+SURV-20260854,2026/02/12,David Ochieng,Western,Forest Edge,231.9,15.29,4.34,9.3,5.0
+SURV-20260559,2026-05-23,Mercy Nekesa,Nyanza,Agroforestry,197.5g,16.08,3.04,31.9,4.0
+SURV-20260623,01/30/2026,MERCY NEKESA,Western, FOREST EDGE ,,20.88,4.17,18.2,3.0
+SURV-20260500,2026-03-18,Kevin Mutua,Nyanza,Agroforestry,231.3,18.8,3.61,5.5,3.0
+SURV-20260495,2026-02-22,Brian Kiprop,Rift Valley,Wetland Buffer,278.9,15.16,4.14,39.7,4.0
+SURV-20260635,2026-02-02,BRIAN KIPROP,Central Highlands,Agroforestry,184.5,18.14,3.55,18.2,5.0
+SURV-20260528,2026-01-26,David Ochieng,Rift valley,Wetland Buffer,255.6,18.53,4.35,10.6,2.0
+SURV-20260759,2026-01-24,Mary Atieno,Central Highlands,Deep Forest,245.3,18.36,3.94,4.7,2.0
+SURV-20260600,2026-04-26,Sarah O'Connor,Eastern Mau,Wetland Buffer,321.9,21.21,4.08,12.8,4.0
+SURV-20260582,2026-05-31,Faith Chepkoech,Rift Valley,Deep Forest,269.6,17.97,3.92,16.8,4.0
+SURV-20260712,2026-04-05,brian   kiprop,Rift Valley,Forest Edge,234.9,17.72,4.61,13.4,5.0
+SURV-20260775,2026-06-02,Sarah O'Connor,Nyanza,Deep Forest,282.8,17.14,4.29,13.1,4.0
+SURV-20260732,2026-03-17,Mercy Nekesa,Eastern Mau,Forest Edge,240.7,22.59,16.2,30.4,4.0
+SURV-20260164,2026/03/15,Mary Atieno,Eastern Mau,AGROFORESTRY,323.1,18.85,4.58,11.5,4.0
+SURV-20260229,2026-04-09,David Ochieng,central highlands,Forest Edge,280.1,15.28,3.43,5.5,5.0
+SURV-20260437,2026/04/13,Brian Kiprop,Eastern Mau,Agroforestry,256.9g,19.2,4.9,28.2,4.0
+SURV-20260800,2026-03-21,Mary Atieno, NYANZA ,Deep Forest,406.5g,22.06,4.72,23.2,3.0
+SURV-20260213,2026-05-23,Brian Kiprop,Nyanza,Wetland Buffer,270.5,14.3,4.15,34.6,2.0
+SURV-20260936,2026/06/19,David Ochieng,Eastern Mau,Agroforestry,267.3,21.89,4.31,8.5,4.0
+SURV-20260080,2026-05-01,Kevin Mutua,Rift Valley,Forest Edge,226.8,19.11,3.46,13.7,5.0
+SURV-20260149,2026-05-28,PETER KAMAU,RIFT VALLEY,Deep Forest,189.0,19.44,3.81,17.5,3.0
+SURV-20260303,2026-01-02,Peter Kamau,Western,Agroforestry,280.0,18.94,3.99,14.7,3.0
+SURV-20260888,2026-02-04,Brian Kiprop,Eastern Mau,WETLAND BUFFER,302.7,16.91,3.93,32.5 mg/kg,4.0
+SURV-20260810,2026-06-29,Mercy Nekesa,Eastern Mau,Forest Edge,156.0,17.6,4.36,19.3,2.0
+SURV-20260558,2026-06-07,Sarah O'Connor,Rift Valley,forest edge,183.3,21.14,3.99,27.4,5.0
+SURV-20260425,2026-03-17,Faith Chepkoech,Rift Valley,Wetland Buffer,221.2,17.11,4.07,13.4,3.0
+SURV-20260044,2026-03-05,Samuel Ng'ang'a,Nyanza,WETLAND BUFFER,206.9,18.39,4.17,15.7,3.0
+SURV-20260533,2026/01/29,Mercy Nekesa,Nyanza,Deep Forest,363.5g,18.82,4.32,18.2,5.0
+SURV-20260134,2026-04-11,Sarah O'Connor,Nyanza Region,Wetland Buffer,264.1,16.23,3.15,41.5,4.0
+SURV-20260838,02/05/2026,Samuel Ng'ang'a,Rift Valley,Forest Edge,225.8,18.18,4.64,13.0,
+SURV-20260312,2026-05-02,SAMUEL NG'ANG'A,Central Highlands,Forest Edge,276.7,18.22,4.57,12.5,2.0
+SURV-20260409,2026-06-18,grace   wanjiku,Western,Forest Edge,292.0,19.93,4.19,9.5,4.0
+SURV-20260524,2026-05-29,david ochieng,Western,Agroforestry,263.0,16.62,3.26,44.0 mg/kg,3.0
+SURV-20260667,2026-04-01,Sarah O'Connor,western ,Wetland Buffer,326.8g,21.39,3.95,25.6,3.0
+SURV-20260526,2026/02/25,  grace wanjiku ,Eastern Mau,Forest Edge,237.5g,16.71,4.38,7.4,5.0
+SURV-20260865,2026-06-02,Kevin Mutua,Nyanza,Agroforestry,192.0,19.41,4.19,33.3 mg/kg,3.0
+SURV-20260825,2026-04-23,Sarah O'Connor,Nyanza,Wetland Buffer,180.0,19.42,4.02,12.5,
+SURV-20260001,17-Jan-2026,Kevin Mutua,Eastern-Mau,Deep Forest,308.1,19.89,4.34,17.1,1.0
+SURV-20260361,2026-06-02,Grace Wanjiku,Nyanza,Deep Forest,280.5g,20.23,5.19,13.0,5.0
+SURV-20260383,2026-06-20,Samuel Ng'ang'a,Rift Valley,Forest Edge,297.5,17.7,4.58,9.6,
+SURV-20260317,2026-05-12,sARAH o'cONNOR,Nyanza Region,Forest-Edge,260.2,20.58,3.71,13.3,5.0
+SURV-20260774,2026/05/10,Samuel Ng'ang'a,WESTERN,Forest Edge,240.2,18.6,4.56,18.8,4.0
+SURV-20260236,2026/05/10,samuel ng'ang'a,Eastern Mau,Wetland Buffer,-50.0,17.62,4.56,29.2,3.0
+SURV-20260426,2026-02-05,Kevin Mutua,Rift Valley,Deep Forest,193.9g,16.95,3.91,3.8,5.0
+SURV-20260584,2026/01/10,Brian Kiprop,E. Mau,Forest Edge,274.6,19.34,4.13,5.9,5.0
+SURV-20260372,2026-04-30,SAMUEL NG'ANG'A,Central Highlands,Forest Edge,419.9,17.82,4.78,24.6,5.0
+SURV-20260903,2026-02-09,Sarah O'Connor,Western,forest edge,,16.41,3.21,14.8,1.0
+SURV-20260173,2026-05-19,SAMUEL NG'ANG'A,Eastern Mau,Agroforestry,252.5,19.27,3.73,31.5 mg/kg,5.0
+SURV-20260126,2026/04/12,kEVIN mUTUA,Nyanza,Agroforestry,213.0,18.92,4.13,20.2,5.0
+SURV-20260487,2026-03-02,David Ochieng,Central,Deep Forest,317.6,20.38,3.56,9.2,4.0
+SURV-20260517,2026-06-08,bRIAN kIPROP,Eastern Mau,forest edge,247.9,17.81,4.17,40.8 mg/kg,2.0
+SURV-20260606,2026-04-07,Kevin Mutua,Eastern-Mau,Forest Edge,297.5,15.7,4.35,N/A,3.0
+SURV-20260989,2026-02-14,  faith chepkoech ,Central Highlands,Forest Edge,232.6,19.37,4.87,60.1,5.0
+SURV-20260091,2026-03-20,Mary Atieno,Eastern Mau,Agroforestry,208.1,14.87,3.63,23.0,3.0
+SURV-20260987,2026-04-21,kEVIN mUTUA,Eastern Mau,Forest Edge,271.7,19.65,3.97,12.3,3.0
+SURV-20260182,2026-01-28,Mercy Nekesa,Eastern Mau,Wetland Buffer,265.8,16.26,4.84,6.4,3.0
+SURV-20260364,2026-06-10,Faith Chepkoech,Eastern Mau,Wetland Buffer,274.3,17.3,3.77,1.0 mg/kg,1.0
+SURV-20260275,2026-03-17,Sarah O'Connor,Eastern Mau,Wetland Buffer,267.6,19.49,3.65,13.6,4.0
+SURV-20260765,06-Mar-2026,Mary Atieno,Eastern Mau,Forest Edge,240.9,17.62,3.92,4.5,
+SURV-20260980,2026-04-12,Sarah O'Connor,Eastern Mau,Wetland Buffer,223.8,18.48,4.36,29.3,3.0
+SURV-20260070,2026-03-26,Grace Wanjiku,Rift Valley,Agroforestry,358.1,18.32,3.79,28.5,4.0
+SURV-20260292,02/18/2026,Kevin Mutua,Nyanza,Deep Forest,264.0,,4.55,7.0,5.0
+SURV-20260132,2026-04-10,peter kamau,Rift Valley,Deep Forest,234.0,18.14,3.97,29.4,4.0
+SURV-20260301,03/07/2026,Sarah O'Connor,Eastern-Mau,Wetland Buffer,297.8,20.47,5.02,5.3,5.0
+SURV-20260569,2026-04-26,Mercy Nekesa,RiftValley,Deep Forest,322.7,19.86,3.1,31.3 mg/kg,4.0
+SURV-20260327,2026-02-12,Peter Kamau,Rift Valley,Forest Edge,231.4,17.1,4.21,10.8,5.0
+SURV-20260145,2026-06-28,Samuel Ng'ang'a,Rift Valley,Forest Edge,155.1,16.89,4.13,17.6,4.0
+SURV-20260519,2026-03-27,brian kiprop,Eastern Mau,Agroforestry,,17.33,3.71,63.7 mg/kg,3.0
+SURV-20260890,02/18/2026,Brian Kiprop,RIFT VALLEY,Forest Edge,246.5,20.59,4.17,7.0,5.0
+SURV-20260979,2026-03-05,Grace Wanjiku,Nyanza,Deep Forest,383.2,18.75,4.19,54.1,5.0
+SURV-20260136,2026-02-24,Grace Wanjiku,Rift Valley,Agroforestry,364.2,17.62,3.8,16.6,5.0
+SURV-20260914,2026-06-26,Sarah O'Connor,Rift Valley,Deep Forest,244.8,19.51,4.53,5.3,2.0
+SURV-20260735,2026-02-07,KEVIN MUTUA,Western,Forest Edge,189.5g,19.31,4.02,8.7,5.0
+SURV-20260165,2026-03-17,Mary Atieno,Eastern Mau,Wetland Buffer,213.9,19.35,5.14,13.8,4.0
+SURV-20260029,2026-04-09,Mary Atieno,Nyanza,Agroforestry,248.5g,20.35,4.38,19.6,4.0
+SURV-20260617,2026-02-14,Sarah O'Connor,Eastern Mau,forest edge,-12.5,16.24,3.65,19.4,5.0
+SURV-20260194,2026-03-07,Sarah O'Connor,central highlands,Forest Edge,247.7,19.72,4.32,5.7 mg/kg,3.0
+SURV-20260479,2026-04-30,fAITH cHEPKOECH,Rift Valley,Agroforestry,,17.54,4.68,31.9,4.0
+SURV-20260820,2026-06-29,Faith Chepkoech,Nyanza,WETLAND BUFFER,240.2,18.76,4.6,15.2,4.0
+SURV-20260434,2026-01-24,Mary Atieno,E. Mau,Forest Edge,251.7,18.65,3.85,15.9,4.0
+SURV-20260602,2026/05/21,sarah   o'connor,Eastern Mau,Deep Forest,275.9,17.79,4.26,11.6,5.0
+SURV-20260170,2026-01-05,Mercy Nekesa,Eastern Mau,AGROFORESTRY,293.0,16.32,4.57,24.5,4.0
+SURV-20260876,2026-04-01,David Ochieng,Western,Forest Edge,244.6,16.72,3.85,24.0,5.0
+SURV-20260141,2026-06-26,KEVIN MUTUA,Rift Valley,Wetland,292.4,20.49,3.98,27.9,4.0
+SURV-20260174,2026-05-11,david ochieng,Western,Forest Edge,291.7,13.2,4.5,24.9,5.0
+SURV-20260007,2026-01-16,kevin   mutua,Central Highlands,Agroforestry,208.7,20.61,3.67,3.5,3.0
+SURV-20260994,2026-03-19,PETER KAMAU,Eastern Mau,AGROFORESTRY,293.5,20.07,4.05,46.9,2.0
+SURV-20260555,2026-06-27,Brian Kiprop,Eastern Mau,Forest Edge,264.6,15.8,3.78,ND,3.0
+SURV-20260713,2026-05-11,Kevin Mutua,Central Highlands,Forest Edge,168.7,16.21,3.21,26.5 mg/kg,5.0
+SURV-20260762,2026-04-10,Brian Kiprop,Eastern Mau,Wetland Buffer,320.6,17.57,4.4,16.7,3.0
+SURV-20260074,2026-01-24,Mary Atieno,Central Highlands,Wetland Buffer,141.4,17.2,3.36,9.4,4.0
+SURV-20260750,2026/01/29,Sarah O'Connor,Rift Valley,Forest Edge,257.5,16.62,3.93,2.2,1.0
+SURV-20260137,19-Apr-2026,Sarah O'Connor,Rift Valley,Forest Edge,203.5,13.59,4.65,39.8 mg/kg,4.0
+SURV-20260239,2026-02-25,fAITH cHEPKOECH,Eastern Mau,Agroforestry,287.9,18.95,4.06,30.3,
+SURV-20260146,2026-06-03,Brian Kiprop,RIFT VALLEY,Wetland Buffer,180.8,17.05,4.48,17.6,4.0
+SURV-20260868,2026-05-31,Sarah O'Connor,Eastern Mau,Agroforestry,232.4,17.85,3.89,36.3,1.0
+SURV-20260235,2026-03-30,Peter Kamau,Eastern Mau,Deep Forest,215.9,15.85,3.61,5.6,4.0
+SURV-20260221,2026-01-23,Peter Kamau,E. Mau,Agroforestry,242.6,16.21,4.71,19.1,2.0
+SURV-20260215,2026/05/13,Grace Wanjiku,Eastern Mau,Wetland Buffer,243.7,21.59,3.76,17.7,5.0
+SURV-20260724,2026-01-22,SARAH O'CONNOR,nyanza,Agroforestry,237.2,16.15,3.22,9.6,3.0
+SURV-20260133,01/17/2026,sarah   o'connor,EASTERN MAU,Wetland Buffer,250.2,18.59,4.26,9.9,3.0
+SURV-20260651,2026-03-30,DAVID OCHIENG,E. Mau,Wetland Buffer,265.0,20.25,3.63,35.1,5.0
+SURV-20260817,2026-01-08,Faith Chepkoech,Western,Forest Edge,321.5g,14.48,4.04,24.7,5.0
+SURV-20260719,2026-02-12,Brian Kiprop,Nyanza,Forest Edge,264.1,19.68,3.46,25.5,99.0
+SURV-20260423,2026-05-18,Mary Atieno,Rift Valley,Deep Forest,101.3,16.37,4.49,34.8,5.0
+SURV-20260186,2026-03-22,Samuel Ng'ang'a,Western,Forest Edge,204.7,16.46,3.78,31.8,2.0
+SURV-20260042,2026-05-17,Kevin Mutua,Nyanza,Deep Forest,256.6g,16.53,3.9,33.1,4.0
+SURV-20260671,2026-06-21,Sarah O'Connor,Rift Valley,Agroforestry,330.2,18.86,4.27,11.3 mg/kg,5.0
+SURV-20260109,03/26/2026,mercy nekesa,Central Highlands,Forest Edge,243.5g,17.51,3.73,10.8,3.0
+SURV-20260347,2026-06-28,Kevin Mutua,Rift Valley,Wetland Buffer,228.0,15.98,4.99,11.8,4.0
+SURV-20260057,2026-04-09,Brian Kiprop,Central Highlands,Wetland Buffer,326.1,16.07,4.47,29.1,5.0
+SURV-20260645,2026-05-19,david   ochieng,Eastern Mau,Forest Edge,260.2g,13.17,3.89,N/A,3.0
+SURV-20260766,21-May-2026,MERCY NEKESA,Eastern Mau,Wetland Buffer,191.6g,19.85,3.82,13.0,5.0
+SURV-20260619,2026-01-12,David Ochieng,Central,Deep Forest,184.8,16.51,4.03,16.4,3.0
+SURV-20260484,2026-05-24,David Ochieng,Eastern Mau,Forest Edge,256.3,20.15,4.38,7.8,5.0
+SURV-20260469,2026-02-02,Sarah O'Connor,Nyanza,agroforestry ,295.4,16.92,4.43,33.5,4.0
+SURV-20260944,2026-03-27,Grace Wanjiku,Eastern Mau,Forest Edge,188.2,19.58,3.87,12.7,4.0
+SURV-20260436,2026-01-23,david   ochieng,CENTRAL HIGHLANDS,Wetland Buffer,266.7g,17.54,4.1,33.6,5.0
+SURV-20260025,2026-05-21,kevin mutua,Nyanza,agroforestry ,256.3,19.67,3.14,9.9,4.0
+SURV-20260515,2026-06-22,Faith Chepkoech,Western,Forest Edge,303.8,17.84,4.08,1.8,5.0
+SURV-20260528,2026-01-26,David Ochieng,Rift valley,Wetland Buffer,255.6,18.53,4.35,10.6,2.0
+SURV-20260583,2026-01-20,Mary Atieno,Rift valley,Forest Edge,233.3,19.61,3.92,22.2,1.0
+SURV-20260679,2026-04-05,Mercy Nekesa,WESTERN,Deep Forest,207.9g,21.58,3.79,9.1,3.0
+SURV-20260761,2026-02-01,Samuel Ng'ang'a,rift valley ,Deep Forest,N/A,,4.75,11.4,3.0
+SURV-20260939,2026-03-25,Mercy Nekesa,Eastern Mau,Forest Edge,193.5,18.14,5.2,39.5,2.0
+SURV-20260339,2026-02-06,Sarah O'Connor,Western,Agroforestry,232.1,15.74,4.6,16.6,3.0
+SURV-20260052,2026-02-05,Samuel Ng'ang'a,Eastern Mau,forest edge,177.3g,16.27,3.45,9.5,4.0
+SURV-20260384,2026-02-13,Kevin Mutua,Central Highlands, FOREST EDGE ,241.1,18.96,4.44,5.9,4.0
+SURV-20260935,21-Mar-2026,  david ochieng , NYANZA ,Deep_Forest,341.5,17.17,4.7,22.2,3.0
+SURV-20260627,2026-03-02,Mary Atieno,Rift Valley,Agroforestry,204.6,15.41,3.5,27.1,4.0
+SURV-20260694,2026-06-20,Samuel Ng'ang'a,Nyanza,Wetland Buffer,252.5,16.77,4.28,7.2,2.0
+SURV-20260637,2026-02-12,David Ochieng,Rift Valley,Agroforestry,296.8,18.65,4.19,28.0,5.0
+SURV-20260265,2026-06-28,Faith Chepkoech,Nyanza,Agroforestry,238.6,-4.2,3.57,14.3,3.0
+SURV-20260589,05/31/2026,  kevin mutua ,Eastern Mau,Agroforestry,,18.4,,31.8,5.0
+SURV-20260778,01/22/2026,David Ochieng,Rift Valley,Agroforestry,275.9g,18.61,4.49,5.9,4.0
+SURV-20260891,2026-01-18,David Ochieng,Eastern Mau,Forest Edge,238.4,16.69,4.01,34.2 mg/kg,5.0
+SURV-20260445,2026-04-02,David Ochieng,Eastern Mau,Agroforestry,234.6g,17.55,3.96,20.8,4.0
+SURV-20260396,2026-06-07,MARY ATIENO,Eastern Mau,Wetland Buffer,212.9,18.88,4.34,34.0 mg/kg,3.0
+SURV-20260177,2026-05-10,Samuel Ng'ang'a,Rift Valley,agroforestry ,205.3,17.86,4.37,36.3,3.0
+SURV-20260019,2026-06-01,Grace Wanjiku,Eastern-Mau,Agroforestry,291.5,22.33,3.73,18.8,5.0
+SURV-20260548,2026-04-17,Kevin Mutua,Westrn,Forest Edge,222.6,18.21,4.4,19.8,3.0
+SURV-20260737,2026-05-12,mary atieno,Western,Forest Edge,257.5g,16.3,4.34,11.3,5.0
+SURV-20260062,2026-05-15,peter   kamau,Nyanza Region,Forest Edge,223.3,18.94,4.29,14.7,4.0
+SURV-20260273,2026-01-28,Mercy Nekesa,Rift Valley,Deep Forest,231.1,17.31,3.99,11.7,4.0
+SURV-20260969,2026-06-15,Kevin Mutua,Rift Valley,Agroforestry,286.4,,3.95,27.9,4.0
+SURV-20260279,2026-01-12,Grace Wanjiku,Western,Wetland Buffer,246.6,18.37,4.43,32.2,5.0
+SURV-20260369,2026-01-04,Mercy Nekesa,Eastern Mau,Agroforestry,363.4,19.88,3.74,6.8,3.0
+SURV-20260676,2026-05-11,mercy   nekesa,Central Highlands,Agroforestry,293.3,15.63,,24.6,4.0
+SURV-20260630,07-Mar-2026,david ochieng,Rift Valley,Forest Edge,180.9,18.41,4.3,8.2,5.0
+SURV-20260599,04/24/2026,Kevin Mutua,Western,Wetland Buffer,239.7,18.35,4.37,19.1,3.0
+SURV-20260669,2026-06-15,Mary Atieno,Eastern Mau,Agroforestry,383.0g,17.88,4.7,26.5 mg/kg,4.0
+SURV-20260804,2026-06-15,Faith Chepkoech,Nyanza,Agroforestry,223.2g,16.32,4.3,11.3,2.0
+SURV-20260457,27-Jan-2026,  mercy nekesa ,Eastern Mau,Agroforestry,221.9,20.83,3.98,0.5,4.0
+SURV-20260394,2026-04-18,Sarah O'Connor,Eastern-Mau,Forest Edge,282.2,19.79,5.01,N/A,4.0
+SURV-20260696,2026-02-15,peter kamau,Rift Valley,Forest Edge,317.5,16.47,4.4,39.3,2.0
+SURV-20260814,2026-02-21,brian   kiprop,Eastern Mau,Forest-Edge,158.3,19.23,3.28,13.5,3.0
+SURV-20260376,2026-01-18,Mercy Nekesa,Eastern Mau,Forest Edge,194.5g,18.44,4.71,28.9,4.0
+SURV-20260413,2026-02-20,FAITH CHEPKOECH,Western,Agroforestry,237.2,18.48,3.8,30.0,4.0
+SURV-20260075,2026-05-04,Brian Kiprop,Western,Agroforestry,308.3,,4.29,22.0,5.0
+SURV-20260965,2026-06-20,Kevin Mutua,Nyanza Region,Forest Edge,348.5,20.18,4.85,15.1,
+SURV-20260501,2026-01-21,Mary Atieno,Nyanza,Forest Edge,255.9g,18.52,4.56,null,4.0
+SURV-20260615,2026-05-04,Grace Wanjiku,Western,Forest Edge,307.7,20.16,4.54,21.6,4.0
+SURV-20260115,2026-04-02,David Ochieng,Central,Forest Edge,278.8,16.72,3.63,18.2,2.0
+SURV-20260418,2026-01-22,Brian Kiprop,Rift Valley,Agroforestry,253.6,17.42,3.85,24.2,5.0
+SURV-20260090,2026-05-30,David Ochieng,Rift Valley,Agroforestry,272.1,15.22,3.92,19.1,4.0
+SURV-20260514,2026-05-27,Samuel Ng'ang'a,Nyanza Region,Forest Edge,226.8,18.61,3.38,10.2,
+SURV-20260950,2026-02-20,  samuel ng'ang'a ,Central,Wetland Buffer,267.8,16.61,4.08,1.7,3.0
+SURV-20260666,2026-05-06,Samuel Ng'ang'a,Western,Deep Forest,152.4,20.04,4.23,22.8,2.0
+SURV-20260927,2026-04-08,Samuel Ng'ang'a,Rift Valley,Deep Forest,271.7,17.38,4.69,13.0,5.0
+SURV-20260012,2026-06-25,Sarah O'Connor,Nyanza,Forest Edge,242.7,20.15,,15.0,5.0
+SURV-20260397,2026-01-09,Peter Kamau,Rift Valley, FOREST EDGE ,235.6,14.43,4.35,49.1,5.0
+SURV-20260585,2026-03-14,Peter Kamau,Nyanza,Forest Edge,246.7,17.5,-1.5,32.5,4.0
+SURV-20260043,2026-05-07,Brian Kiprop,Nyanza,Agroforestry,267.5,18.36,3.82,16.2,
+SURV-20260168,2026-01-31,Samuel Ng'ang'a,Rift Valley,Agroforestry,194.1,18.87,3.71,16.4,5.0
+SURV-20260417,2026-06-24,PETER KAMAU,Rift Valley,Forest Edge,199.6,,4.09,ND,4.0
+SURV-20260829,2026-06-05,Peter Kamau,Central Highlands,Deep Forest,291.8,23.23,4.35,12.8,3.0
+SURV-20260427,2026-06-05,Peter Kamau,Eastern Mau,Forest Edge,259.1,21.51,4.04,5.2,3.0
+SURV-20260545,2026-05-30,FAITH CHEPKOECH,Rift Valley,Agroforestry,237.7,16.82,4.39,11.2 mg/kg,4.0
+SURV-20260966,2026-04-16,Sarah O'Connor,EASTERN MAU,AGROFORESTRY,215.0,18.39,4.3,11.5,4.0
+SURV-20260693,2026-06-17,pETER kAMAU,Eastern Mau,WETLAND BUFFER,265.0,18.54,4.65,14.3,5.0
+SURV-20260751,2026-06-23,mERCY nEKESA,Nyanza,Forest Edge,225.3,16.62,3.71,18.7,4.0
+SURV-20260740,2026-06-11,Faith Chepkoech,Western,Agroforestry,281.2,18.86,4.11,6.0,5.0
+SURV-20260258,01/19/2026,Mary Atieno,WESTERN,deep forest,171.8,19.71,4.15,12.5,2.0
+SURV-20260336,2026-05-26,Mercy Nekesa,Westrn,Deep_Forest,232.8,20.0,4.43,15.7,4.0
+SURV-20260016,2026-05-22,Kevin Mutua,Eastern Mau,agroforestry ,289.9,17.69,4.09,43.7,4.0
+SURV-20260690,2026-05-21,Grace Wanjiku,Rift valley,agro-forestry,201.4,17.93,4.4,19.5,4.0
+SURV-20260325,2026-06-25,KEVIN MUTUA,Rift Valley, FOREST EDGE ,340.4,104.5,3.54,15.7,4.0
+SURV-20260831,2026-02-14,sAMUEL nG'ANG'A,Rift valley,Forest Edge,282.5,20.85,4.97,7.5,3.0
+SURV-20260223,2026-05-07,Mercy Nekesa,Western,Agroforestry,207.3,16.74,3.71,ND,3.0
+SURV-20260180,2026-04-01,Grace Wanjiku,Eastern-Mau,wetland buffer,338.9,16.58,4.1,18.6,5.0
+SURV-20260100,2026-01-26,Brian Kiprop,Eastern Mau,Forest Edge,182.4,18.92,4.66,30.1,5.0
+SURV-20260522,2026-01-27,Sarah O'Connor,Rift Valley,Agroforestry,330.4,18.92,3.77,24.8,4.0
+SURV-20260023,2026-02-02,Kevin Mutua,Central Highlands,Forest Edge,194.0,13.99,5.03,13.1,3.0
+SURV-20260357,2026-01-28,Samuel Ng'ang'a,Rift Valley,Agroforestry,193.4,18.59,4.9,8.3,5.0
+SURV-20260733,2026-06-15,Peter Kamau,Nyanza,Agroforestry,163.0g,19.48,4.06,N/A,4.0
+SURV-20260945,2026-01-24,sAMUEL nG'ANG'A,Western,Forest Edge,,18.9,3.81,56.3,4.0
+SURV-20260181,06/18/2026,Peter Kamau,Westrn,Deep Forest,265.0,18.84,4.46,7.0,5.0
+SURV-20260341,2026-04-25,Mary Atieno,Eastern Mau,Forest Edge,,21.3,4.37,18.3,4.0
+SURV-20260432,2026-05-14,David Ochieng,nyanza,Deep Forest,276.7g,13.65,4.23,4.7,4.0
+SURV-20260605,2026-05-29,David Ochieng,Eastern Mau,Forest Edge,231.6,18.37,3.11,30.4,4.0
+SURV-20260915,17-Apr-2026,samuel ng'ang'a,Eastern Mau,Agroforestry,400.7,19.0,4.75,16.6,4.0
+SURV-20260204,2026-05-06,Sarah O'Connor,Nyanza,Forest Edge,319.6,20.43,4.29,14.6,3.0
+SURV-20260835,03-Jun-2026,Brian Kiprop,Eastern Mau,Deep Forest,274.5,19.81,4.84,27.7 mg/kg,4.0
+SURV-20260094,11-Mar-2026,sAMUEL nG'ANG'A, eastern mau ,Forest Edge,290.5,16.58,4.05,53.1,3.0
+SURV-20260621,03/20/2026,Faith Chepkoech, eastern mau ,Wetland Buffer,9999.0,18.48,3.82,39.3 mg/kg,3.0
+SURV-20260069,2026-01-14,  samuel ng'ang'a ,Eastern Mau,Forest Edge,287.8,19.5,3.97,7.4,4.0
+SURV-20260683,2026-06-22,Grace Wanjiku,Nyanza,Forest Edge,297.4,20.95,3.92,18.2,5.0
+SURV-20260285,2026-03-21,  samuel ng'ang'a ,Central Highlands,Forest Edge,316.5,18.71,4.64,75.6 mg/kg,5.0
+SURV-20260881,2026-01-16,Samuel Ng'ang'a,Rift Valley,Forest Edge,236.5,17.72,4.5,35.3,99.0
+SURV-20260435,2026-03-20,Samuel Ng'ang'a,Eastern Mau,Deep Forest,234.4,17.46,4.92,26.5,5.0
+SURV-20260154,2026/02/22,Mercy Nekesa,Eastern Mau,Deep Forest,186.1,16.25,3.66,34.4,4.0
+SURV-20260076,27-Mar-2026,David Ochieng,Rift Valley,Agroforestry,235.1,16.21,3.73,7.5,99.0
+SURV-20260802,2026-02-24,Brian Kiprop,Nyanza,Agroforestry,253.9,17.06,3.95,15.1,4.0
+SURV-20260581,2026-01-17,Faith Chepkoech,Western,Forest Edge,309.2,16.38,3.82,36.4,2.0
+SURV-20260447,2026/02/26,Mercy Nekesa,Central Highlands,Forest Edge,234.7,15.28,4.55,13.0,1.0
+SURV-20260189,2026-02-12,Mary Atieno,Eastern Mau,Forest Edge,260.2,19.19,3.46,24.9,3.0
+SURV-20260272,2026-01-05,dAVID oCHIENG,Rift Valley,Agroforestry,273.6,20.44,3.36,16.8,5.0
+SURV-20260237,2026-04-30,GRACE WANJIKU,Eastern Mau,Forest Edge,184.6,18.76,5.1,14.6,4.0
+SURV-20260488,2026-04-06,Grace Wanjiku,RIFT VALLEY,Deep Forest,250.4,20.0,4.52,7.8,
+SURV-20260560,2026-06-03,Kevin Mutua,Western,Forest Edge,234.5,16.4,4.01,47.4,2.0
+SURV-20260118,2026-01-26,Mary Atieno,Western,Forest Edge,304.8g,19.49,4.29,16.6,4.0
+SURV-20260896,2026-04-21,Kevin Mutua,Eastern Mau,Forest Edge,262.9,20.24,3.92,15.9,4.0
+SURV-20260513,2026-06-01,Sarah O'Connor,Nyanza,Forest Edge,231.9g,15.75,3.78,13.7,4.0
+SURV-20260705,2026-01-24,Mercy Nekesa,rift valley ,Deep Forest,323.5,15.82,4.62,18.0 mg/kg,2.0
+SURV-20260650,2026-06-02,Kevin Mutua,Western,Deep Forest,254.3,18.08,4.78,10.5,4.0
+SURV-20260127,01/15/2026,kevin mutua,Rift Valley,Forest Edge,232.6,17.61,4.12,46.4,5.0
+SURV-20260117,2026-01-07,Mercy Nekesa,Eastern Mau,Forest Edge,328.3,17.92,4.56,26.5,5.0
+SURV-20260474,2026-03-26,faith chepkoech,Rift Valley,Agroforestry,289.0,16.79,3.39,18.8,3.0
+SURV-20260760,2026-05-12,Mary Atieno,Central Highlands,Agroforestry,143.4,18.3,3.98,21.6,3.0
+SURV-20260058,2026-01-28,Sarah O'Connor,Eastern Mau,Agroforestry,285.2,18.34,3.4,10.1,5.0
+SURV-20260604,2026-01-25,Samuel Ng'ang'a,Western,deep forest,301.6,16.06,3.7,29.3,1.0
+SURV-20260741,2026-05-28,Brian Kiprop,Eastern Mau,Forest Edge,143.7,18.09,3.96,9.9,4.0
+SURV-20260998,2026-03-06,Mercy Nekesa,Rift Valley,forest edge,191.9,19.1,4.34,21.7,1.0
+SURV-20260370,2026-05-19,peter   kamau,Rift Valley,agro-forestry,301.7,16.43,4.54,53.0,4.0
+SURV-20260269,2026-04-21,mercy   nekesa,Rift Valley,Deep Forest,314.0,14.02,3.88,27.1,5.0
+SURV-20260047,2026-03-22,Faith Chepkoech,Eastern Mau,Agroforestry,376.5,19.27,3.78,29.5,1.0
+SURV-20260350,2026-01-30,MARY ATIENO,Eastern Mau,Forest Edge,219.4,19.32,3.65,18.3,5.0
+SURV-20260196,2026-01-16,Peter Kamau,Eastern Mau,Deep Forest,210.1,17.39,,20.8,2.0
+SURV-20260103,2026-05-25,Mercy Nekesa,western ,Deep Forest,276.8,18.11,3.44,15.8,4.0
+SURV-20260916,2026/03/24,Mary Atieno,Eastern Mau, FOREST EDGE ,297.7,16.4,4.36,11.7,5.0
+SURV-20260758,2026/03/10,PETER KAMAU,Central Highlands,Deep Forest,289.5,19.9,4.92,7.3,4.0
+SURV-20260808,20-Jan-2026,  brian kiprop ,Rift Valley,Deep Forest,162.7,17.29,4.44,26.7,5.0
+SURV-20260264,2026-06-16,Kevin Mutua,central highlands,Forest Edge,178.4,18.34,4.13,37.4,4.0
+SURV-20260823,2026-01-25,Samuel Ng'ang'a,Rift Valley,Forest Edge,222.7,16.64,4.21,30.9,4.0
+SURV-20260444,2026-03-29,Brian Kiprop,E. Mau,agro-forestry,284.4,14.92,4.09,62.2,4.0
+SURV-20260742,2026-05-18,Sarah O'Connor,Eastern Mau,Deep Forest,175.1,18.32,3.95,6.3,3.0
+SURV-20260305,2026-04-08,Peter Kamau,Western,Agroforestry,290.8,18.23,4.25,26.6,3.0
+SURV-20260342,2026-02-22,David Ochieng,Western,Forest Edge,144.6,18.55,3.8,33.9,3.0
+SURV-20260902,2026-01-08,Mary Atieno,Eastern Mau,Wetland Buffer,missing,14.73,4.02,23.0,4.0
+SURV-20260314,2026-02-20,Kevin Mutua,Eastern Mau,Forest Edge,203.6g,18.21,5.56,23.4,5.0
+SURV-20260150,01/11/2026,Kevin Mutua,Western,Forest Edge,262.6,17.95,4.14,16.2,4.0
+SURV-20260125,06/03/2026,Kevin Mutua,Rift Valley,Agroforestry,223.9g,19.16,3.92,32.1,2.0
+SURV-20260862,06/17/2026,faith chepkoech,Central Highlands,Agroforestry,168.8,19.97,,20.2,5.0
+SURV-20260901,2026-01-01,Mary Atieno,Nyanza,Agroforestry,207.4,16.26,3.73,24.9 mg/kg,4.0
+SURV-20260051,2026-05-17,Mary Atieno,Nyanza,Wetland,264.3,15.2,4.96,14.0,4.0
+SURV-20260354,2026-03-20,Mercy Nekesa,Rift Valley,Agroforestry,175.3,16.44,3.67,11.5,3.0
+SURV-20260900,2026-04-21,samuel ng'ang'a,Eastern Mau,Agroforestry,240.2,15.73,4.19,24.8,5.0
+SURV-20260143,2026-02-19,  mercy nekesa ,Western,Deep Forest,202.9,16.23,4.12,30.3,3.0
+SURV-20260471,2026-05-13,KEVIN MUTUA,Central Highlands,Agroforestry,307.9,20.74,4.1,15.8,4.0
+SURV-20260400,2026-02-25,Faith Chepkoech,Rift Valley,AGROFORESTRY,missing,20.7,,25.3,2.0
+SURV-20260686,2026-05-25,Mary Atieno,Eastern Mau,Deep Forest,269.2,22.99,4.11,12.7,4.0
+SURV-20260321,2026-02-27,DAVID OCHIENG,Rift Valley,Forest Edge,303.1,14.31,4.77,25.2,5.0
+SURV-20260020,2026-03-23,David Ochieng,Rift Valley,Agroforestry,,17.67,4.07,23.0,99.0
+SURV-20260887,2026-01-10,Peter Kamau,Eastern Mau,Forest Edge,233.5g,15.18,4.25,8.7,4.0
+SURV-20260866,2026-05-06,Brian Kiprop,western ,Forest Edge,296.2,16.95,3.75,10.4,4.0
+SURV-20260886,2026-05-13,David Ochieng,Rift Valley,Forest Edge,335.8,18.9,4.3,6.9,5.0
+SURV-20260408,2026-01-26,  kevin mutua ,Eastern Mau,Forest-Edge,230.9,13.93,4.18,N/A,3.0
+SURV-20260538,2026-01-21,David Ochieng,Nyanza,agroforestry ,165.0g,18.37,3.97,13.7,2.0
+SURV-20260722,2026-06-17,sarah   o'connor,Eastern Mau,Deep Forest,284.3,18.08,3.85,3.3,3.0
+SURV-20260039,2026-02-19,brian   kiprop,Rift Valley,Agroforestry,247.1,18.22,3.46,28.0,5.0
+SURV-20260176,2026-03-25,Samuel Ng'ang'a,Western,Agroforestry,178.9,20.59,3.98,20.9,1.0
+SURV-20260246,2026-01-16,Mercy Nekesa,Eastern Mau,Forest Edge,284.5,13.81,3.32,16.8,2.0
+SURV-20260909,2026-03-08,  grace wanjiku ,Western,Wetland Buffer,245.2,15.89,3.97,N/A,2.0
+SURV-20260895,2026-05-15,David Ochieng,Rift Valley,Wetland Buffer,262.7,17.33,5.24,7.4,5.0
+SURV-20260826,2026-01-17,mercy   nekesa,Eastern Mau,Deep Forest,271.8,15.92,4.24,8.2,4.0
+SURV-20260942,2026-03-14,Faith Chepkoech,Rift Valley,Forest Edge,179.7,15.82,3.52,17.2,1.0
+SURV-20260155,2026-03-20,Samuel Ng'ang'a,Rift Valley,Agroforestry,200.2,14.54,3.77,12.2,5.0
+SURV-20260639,2026-05-23,David Ochieng,Eastern Mau,Deep Forest,293.2,20.92,3.95,7.2,3.0
+SURV-20260288,2026-04-13,Faith Chepkoech,Rift Valley,Deep Forest,328.5,20.88,4.52,10.8,3.0
+SURV-20260626,2026-02-11,Mercy Nekesa,Nyanza,Agroforestry,282.0,19.3,3.84,25.4,3.0
+SURV-20260663,2026-01-07,David Ochieng,Western,Agroforestry,387.1,19.45,4.24,7.7,4.0
+SURV-20260570,2026-04-13,Mercy Nekesa,Rift Valley,Wetland Buffer,285.0,15.32,3.61,17.9,2.0
+SURV-20260815,2026/05/21,Kevin Mutua,Western,Forest Edge,missing,15.46,3.42,5.2,4.0
+SURV-20260018,24-Jan-2026,Brian Kiprop,Western,Forest Edge,185.7g,16.42,4.61,9.5,4.0
+SURV-20260128,2026-05-18,peter   kamau,Nyanza,Forest Edge,314.8,18.27,3.63,15.4,4.0
+SURV-20260323,2026-04-21,Mary Atieno,Eastern Mau,Agroforestry,268.8,19.66,3.53,3.0,4.0
+SURV-20260256,2026-01-27,Grace Wanjiku,Western,Agroforestry,230.3,16.42,4.15,17.7,4.0
+SURV-20260721,2026-01-26,gRACE wANJIKU,Eastern-Mau,agroforestry ,289.6,16.95,4.37,10.1,5.0
+SURV-20260448,2026-06-22,Mercy Nekesa,RiftValley,Agroforestry,265.0,21.5,4.65,14.7,5.0
+SURV-20260191,2026-05-04,Brian Kiprop,Rift Valley,Forest Edge,280.0,18.48,4.06,47.4,4.0
+SURV-20260116,2026-04-13,Brian Kiprop,E. Mau,Wetland Buffer,298.9,17.46,4.1,44.1,4.0
+SURV-20260847,2026/01/29,brian   kiprop,Rift Valley,Forest Edge,146.3,17.86,3.83,14.0 mg/kg,5.0
+SURV-20260607,2026-02-28,David Ochieng,Central Highlands,Agroforestry,-12.5,19.11,3.55,24.9,4.0
+SURV-20260181,06/18/2026,Peter Kamau,Westrn,Deep Forest,292.9,18.84,4.46,7.0,5.0
+SURV-20260302,2026-05-29,brian   kiprop,Nyanza,Deep Forest,223.3,20.14,3.82,6.9,5.0
+SURV-20260140,2026-03-20,Mary Atieno,Nyanza,Deep Forest,163.6,17.5,,31.9,4.0
+SURV-20260782,2026-04-25,Samuel Ng'ang'a,Western, FOREST EDGE ,207.0,16.69,3.42,30.9,5.0
+SURV-20260794,2026-05-29,Faith Chepkoech,Nyanza,Wetland Buffer,262.6,17.19,3.33,23.6,4.0
+SURV-20260790,2026-01-03,Sarah O'Connor,Eastern Mau,Agroforestry,301.4g,,4.11,15.8,4.0
+SURV-20260928,2026-02-24,david ochieng,Nyanza,Agroforestry,183.2,14.77,4.64,6.7,3.0
+SURV-20260518,2026-01-12,Grace Wanjiku,CENTRAL HIGHLANDS,Forest Edge,163.0,16.34,4.01,40.5,3.0
+SURV-20260373,2026-03-15,Brian Kiprop,Rift Valley,Forest Edge,278.4,17.8,4.91,25.1,5.0
+SURV-20260046,2026-06-24,  david ochieng ,Rift Valley,Forest Edge,216.4,19.21,4.61,18.4 mg/kg,4.0
+SURV-20260995,2026-04-06,sARAH o'cONNOR,RIFT VALLEY,Agroforestry,171.8,18.41,4.5,4.3,6.0
+SURV-20260158,2026/04/11,Kevin Mutua,Eastern Mau,forest edge,318.1,22.13,4.24,48.7,
+SURV-20260985,2026-04-16,Peter Kamau,nyanza,Forest Edge,214.2,17.7,4.16,14.4,5.0
+SURV-20260172,2026-01-17,Peter Kamau,Nyanza,Forest Edge,9999.0,17.13,4.12,27.6,4.0
+SURV-20260017,2026-04-03,Samuel Ng'ang'a,Nyanza,Forest Edge,N/A,17.72,4.48,50.9 mg/kg,5.0
+SURV-20260512,2026-05-15,Faith Chepkoech,Eastern Mau,Agroforestry,310.8,104.5,4.62,15.0,4.0
+SURV-20260049,2026-05-03,Peter Kamau,Western,Forest Edge,335.0,17.31,4.19,40.4,5.0
+SURV-20260192,2026-04-24,Faith Chepkoech,Rift Valley,agro-forestry,263.3,19.22,3.87,16.6,5.0
+SURV-20260970,2026-01-07,David Ochieng,Rift Valley,Forest Edge,166.3,17.85,4.03,29.4,3.0
+SURV-20260516,2026-01-19,MERCY NEKESA,Eastern Mau,Deep Forest,220.4,20.46,4.68,14.9,5.0
+SURV-20260747,2026-04-06,Mercy Nekesa,Nyanza Region,Forest Edge,N/A,15.72,4.48,32.8 mg/kg,1.0
+SURV-20260753,01/16/2026,Peter Kamau,Western,Deep Forest,264.7,16.45,3.32,12.8,1.0
+SURV-20260481,2026-02-21,dAVID oCHIENG,Rift Valley,Agroforestry,N/A,16.37,4.52,30.9,4.0
+SURV-20260284,2026-03-30,kevin   mutua,Nyanza,Deep Forest,177.6,20.1,3.75,36.6,3.0
+SURV-20260788,2026-05-04,Grace Wanjiku,Nyanza,Agroforestry,252.5,12.58,4.17,6.6,4.0
+SURV-20260718,2026-03-30,  samuel ng'ang'a ,Nyanza,Wetland Buffer,328.6,16.01,4.28,26.1,4.0
+SURV-20260226,02/25/2026,Mercy Nekesa,Western,Forest Edge,169.9,19.8,3.82,55.0,4.0
+SURV-20260027,2026-03-14,Grace Wanjiku,Central,Deep Forest,357.3,16.23,3.69,1.5,
+SURV-20260906,2026-05-08,FAITH CHEPKOECH,Rift Valley,Agroforestry,232.5,20.08,4.08,19.6,4.0
+SURV-20260438,2026-06-16,PETER KAMAU,Rift Valley,Deep Forest,236.0,14.85,4.44,21.8,0.0
+SURV-20260622,2026-03-28,Grace Wanjiku,RIFT VALLEY,Wetland Buffer,301.0,21.18,4.02,16.1,4.0
+SURV-20260365,2026-01-21,mary   atieno,Rift Valley,Deep Forest,246.6g,16.55,4.08,10.2,5.0
+SURV-20260230,2026-02-01,  faith chepkoech ,Eastern Mau,Deep Forest,280.5,18.81,4.83,17.2,2.0
+SURV-20260038,2026-05-29,grace wanjiku,Rift Valley,Forest Edge,,14.83,4.02,4.3,2.0
+SURV-20260670,2026-01-24,Sarah O'Connor,Western,Agroforestry,173.6,17.7,4.38,23.3,1.0
+SURV-20260531,2026-04-18,Grace Wanjiku,RIFT VALLEY,Agroforestry,265.0,16.63,4.04,26.9,5.0
+SURV-20260375,2026-06-09,Kevin Mutua,Central,Agroforestry,288.7,21.77,3.96,14.4,4.0
+SURV-20260470,2026-06-17,Grace Wanjiku,EASTERN MAU,Forest Edge,210.8,16.5,3.5,34.9,3.0
+SURV-20260083,2026-01-29,Mercy Nekesa,Central Highlands,Deep Forest,265.0,17.59,3.91,31.9,5.0
+SURV-20260688,2026-04-17,Brian Kiprop,Rift Valley,Deep Forest,9999.0,15.7,41.0,14.2,5.0
+SURV-20260933,2026-02-16,Kevin Mutua,WESTERN,Agroforestry,189.9g,17.96,3.36,29.6,3.0
+SURV-20260781,2026/06/08,Grace Wanjiku,Eastern Mau,Forest Edge,254.4,16.12,5.26,12.0,3.0
+SURV-20260797,2026-06-24,mERCY nEKESA,Nyanza,Agroforestry,263.6,17.18,3.5,46.5,5.0
+SURV-20260195,2026-06-22,Mary Atieno,Western,Agroforestry,272.7,,4.72,18.6,4.0
+SURV-20260938,2026-01-27,Mary Atieno,Nyanza,Forest Edge,251.0,15.54,4.18,7.8,4.0
+SURV-20260948,2026-01-25,Mercy Nekesa,Central Highlands,Deep Forest,223.1,16.77,4.61,36.7,1.0
+SURV-20260504,2026-06-06,Samuel Ng'ang'a,Rift Valley,Deep Forest,214.2,17.0,3.83,15.2,3.0
+SURV-20260192,2026-04-24,Faith Chepkoech,Rift Valley,agro-forestry,265.0,19.22,3.87,16.6,5.0
+SURV-20260912,2026-02-03,Kevin Mutua,Eastern Mau, FOREST EDGE ,254.7,17.72,4.75,23.6,5.0
+SURV-20260580,2026-01-19,Peter Kamau,Western,Wetland Buffer,215.6,20.22,3.41,11.7,3.0
+SURV-20260161,2026-06-29,Mary Atieno,Eastern Mau,AGROFORESTRY,206.9g,15.55,4.1,20.0,3.0
+SURV-20260681,05/11/2026,Mercy Nekesa,nyanza,Deep Forest,224.5g,16.53,4.75,20.7,5.0
+SURV-20260184,2026-05-06,brian   kiprop,Eastern Mau, FOREST EDGE ,265.0,19.94,4.46,43.2,5.0
+SURV-20260163,2026-03-15,Kevin Mutua,Western,Agroforestry,187.6,14.45,3.99,7.2,3.0
+SURV-20260706,2026-04-12,Kevin Mutua,Central Highlands,Agroforestry,263.1,16.9,4.26,3.4,2.0
+SURV-20260917,04/08/2026,Faith Chepkoech,Nyanza,Forest Edge,205.4,17.85,4.08,33.0,5.0
+SURV-20260153,2026-06-15,Brian Kiprop,Eastern Mau,Deep Forest,290.7,17.76,4.69,7.8,3.0
+SURV-20260654,25-May-2026,Mary Atieno,Eastern Mau,DEEP FOREST,265.0,18.76,3.85,8.4,5.0
+SURV-20260874,2026-01-23,Mercy Nekesa,Central Highlands,Forest Edge,204.3,21.56,16.2,3.3,4.0
+SURV-20260828,2026-06-11,mercy nekesa,RiftValley,Forest Edge,225.6,18.14,5.19,34.6,4.0
+SURV-20260112,2026-05-21,Faith Chepkoech,Rift Valley,Agroforestry,261.0,15.97,3.14,4.2,4.0
+SURV-20260227,2026-05-26,dAVID oCHIENG,Rift Valley,Deep Forest,211.6g,18.67,3.15,5.0,4.0
+SURV-20260755,10-Apr-2026,Peter Kamau,rift valley ,wetland buffer,273.5,14.95,4.72,33.6,4.0
+SURV-20260104,2026-01-02,David Ochieng,western ,Wetland Buffer,257.7,21.98,4.42,45.5 mg/kg,2.0
+SURV-20260422,2026-05-05,MERCY NEKESA,Rift Valley,Forest Edge,231.0,15.85,4.1,6.5,3.0
+SURV-20260420,2026/04/02,Brian Kiprop,central highlands,Wetland Buffer,295.4,17.97,4.55,6.9,4.0
+SURV-20260996,2026/04/23,Grace Wanjiku,Western,Agroforestry,171.1,20.64,4.37,10.1,4.0
+SURV-20260587,2026-05-05,Kevin Mutua,Rift Valley,Forest-Edge,286.1,14.5,3.66,21.7 mg/kg,5.0
+SURV-20260856,2026-06-02,kevin   mutua,Central Highlands,Wetland Buffer,348.0,21.56,3.77,39.1,2.0
+SURV-20260673,2026-04-25,Faith Chepkoech,Western,Agroforestry,294.3,18.16,3.53,34.8,5.0
+SURV-20260120,2026-01-21,Brian Kiprop,Western,Forest Edge,200.3g,18.56,4.59,13.9,5.0
+SURV-20260054,26-Mar-2026,Mercy Nekesa,Eastern Mau,Deep Forest,261.6g,15.66,4.28,5.8,4.0
+SURV-20260152,2026-02-20,Mary Atieno,Western,Forest Edge,224.1,19.75,4.42,15.4,3.0
+SURV-20260404,2026-06-24,Samuel Ng'ang'a,Rift Valley,Wetland Buffer,236.4,18.09,4.46,9.7 mg/kg,3.0
+SURV-20260537,2026-03-24,David Ochieng,Western,Deep Forest,265.0,16.25,4.52,4.5,5.0
+SURV-20260208,2026-06-24,Sarah O'Connor,RiftValley,Agroforestry,239.6,17.52,4.02,26.0 mg/kg,5.0
+SURV-20260659,2026-01-14,Kevin Mutua,Rift Valley, FOREST EDGE ,324.1,20.74,4.18,12.3 mg/kg,4.0
+SURV-20260926,2026-06-20,David Ochieng,Eastern Mau,Agroforestry,227.6,16.79,4.61,4.7,4.0
+SURV-20260836,2026-05-20,david   ochieng,Eastern Mau,agro-forestry,301.0,14.95,4.05,6.9,5.0
+SURV-20260009,2026/02/06,SARAH O'CONNOR,Nyanza,forest edge,319.6,-4.2,3.87,89.2,4.0
+SURV-20260885,2026-05-27,Peter Kamau,Rift Valley,AGROFORESTRY,missing,17.52,3.98,12.9,5.0
+SURV-20260037,2026-06-04,Mercy Nekesa,Rift Valley,Wetland Buffer,248.2g,15.83,4.25,15.2,4.0
+SURV-20260453,2026-03-31,Grace Wanjiku,Western,agroforestry ,273.4,17.08,4.62,47.7,4.0
+SURV-20260652,04/28/2026,Grace Wanjiku,Eastern Mau,AGROFORESTRY,267.0g,17.24,3.85,null,3.0
+SURV-20260254,2026-03-01,Sarah O'Connor,Nyanza,AGROFORESTRY,196.0g,18.56,4.38,25.5,4.0
+SURV-20260304,2026-06-11,Kevin Mutua,Eastern Mau,Agroforestry,310.4,18.19,3.7,4.7,5.0
+SURV-20260818,2026-01-20,Faith Chepkoech,Rift Valley,Agroforestry,234.5,19.45,4.27,26.0,4.0
+SURV-20260572,2026-03-16,  samuel ng'ang'a ,Nyanza,Agroforestry,258.9,16.47,4.13,13.7,1.0
+SURV-20260624,2026-03-17,Grace Wanjiku, eastern mau ,Wetland Buffer,238.4,18.48,4.21,21.6,4.0
+SURV-20260550,2026-05-03,Grace Wanjiku,Eastern Mau,forest edge,303.6,18.62,4.11,45.6,5.0
+SURV-20260789,2026/04/09,Brian Kiprop,western ,Wetland,288.3,16.08,4.46,19.3,4.0
+SURV-20260263,2026-02-23,Brian Kiprop,Rift Valley,Agroforestry,308.2,16.2,4.52,13.3,
+SURV-20260611,31-May-2026,sARAH o'cONNOR,Eastern Mau,Wetland Buffer,272.2,15.96,3.56,null,5.0
+SURV-20260298,21-Mar-2026,Peter Kamau,Eastern Mau,Forest Edge,225.3g,20.01,4.49,37.0,5.0
+SURV-20260415,2026-01-04,Mary Atieno,Eastern-Mau,Agroforestry,259.8,13.52,4.75,N/A,4.0
+SURV-20260151,2026-06-04,samuel ng'ang'a, eastern mau ,Deep Forest,221.3,17.1,4.0,15.6,5.0
+SURV-20260900,2026-04-21,samuel ng'ang'a,Eastern Mau,Agroforestry,240.2,15.73,4.19,24.8,5.0
+SURV-20260641,01-May-2026,Sarah O'Connor,Western,Deep Forest,246.0,18.63,4.38,5.1,5.0
+SURV-20260974,2026-03-27,Samuel Ng'ang'a,Rift Valley,Wetland Buffer,162.3,19.29,4.12,25.7,5.0
+SURV-20260551,2026-05-25,Faith Chepkoech, eastern mau ,Agroforestry,322.1,18.24,4.74,13.0 mg/kg,3.0
+SURV-20260867,2026-05-28,David Ochieng,central highlands,Agroforestry,247.3,16.99,41.0,56.8,1.0
+SURV-20260489,2026/05/18,David Ochieng,Western, FOREST EDGE ,243.7,19.25,3.56,18.0,1.0
+SURV-20260711,2026-05-03,Samuel Ng'ang'a,Western,Wetland Buffer,214.4,17.76,4.89,7.8,4.0
+SURV-20260148,2026-02-12,Sarah O'Connor,Western,Wetland Buffer,224.3,19.9,3.66,10.6,2.0
+SURV-20260147,07-Jan-2026,Mary Atieno,Nyanza,Forest Edge,307.6,16.83,3.79,17.0,4.0
+SURV-20260791,2026-01-18,Mary Atieno,Western,Deep Forest,300.1,,5.53,15.4,5.0
+SURV-20260320,2026-05-19,Samuel Ng'ang'a,Western,Wetland Buffer,172.7,18.72,4.87,12.5,5.0
+SURV-20260811,2026/01/08,Faith Chepkoech,EASTERN MAU,Forest Edge,284.7,17.65,4.39,N/A,4.0
+SURV-20260968,2026-02-27,Brian Kiprop,Western,Forest Edge,285.3,13.84,4.12,24.2,4.0
+SURV-20260660,2026-02-21,Faith Chepkoech,Eastern Mau,Forest Edge,349.1g,18.26,,16.2,0.0
+SURV-20260771,2026-04-28,Samuel Ng'ang'a,Nyanza,Forest Edge,207.0,18.31,4.11,ND,5.0
+SURV-20260349,2026-02-02,sarah o'connor,Rift Valley,Forest Edge,292.3,12.98,4.27,12.5,5.0
+SURV-20260464,2026-03-17,Grace Wanjiku,RiftValley,Agroforestry,200.3,17.93,4.3,17.2,4.0
+SURV-20260326,2026-02-11,  david ochieng ,Western,Wetland Buffer,201.8,20.67,3.43,29.3,4.0
+SURV-20260187,2026-01-30,David Ochieng,Rift Valley,Deep_Forest,181.3,118.0,4.39,4.4,5.0
+SURV-20260124,2026-03-26,Faith Chepkoech,Eastern Mau,Forest Edge,225.7,19.45,3.98,3.1,4.0
+SURV-20260937,2026-01-29,Samuel Ng'ang'a,Rift Valley,Forest Edge,281.0,17.98,5.01,27.2,4.0
+SURV-20260609,2026-06-24,faith chepkoech,Rift Valley,Deep Forest,269.4,18.32,4.27,25.6,4.0
+SURV-20260144,15-Mar-2026,Kevin Mutua,Western,Deep Forest,249.5,12.84,4.29,41.4,4.0
+SURV-20260752,2026-01-27,kevin   mutua,Eastern-Mau,Deep Forest,192.2,16.57,3.65,35.2,5.0
+SURV-20260711,2026-05-03,Samuel Ng'ang'a,Western,Wetland Buffer,265.0,17.76,4.89,7.8,5.0
+SURV-20260198,2026-01-22,Mercy Nekesa,Nyanza,Agroforestry,286.8,19.73,3.68,32.2,3.0
+SURV-20260610,2026/06/04,David Ochieng,Rift Valley,Agroforestry,241.5,14.28,4.37,19.0,4.0
+SURV-20260280,2026-01-15,Kevin Mutua,Nyanza,Agroforestry,288.7,18.85,3.85,7.4,5.0
+SURV-20260294,2026-03-01,Grace Wanjiku,Rift Valley,Forest Edge,199.7g,18.55,-1.5,33.1,1.0
+SURV-20260913,2026-03-09,Grace Wanjiku,Central Highlands,Agroforestry,121.6g,19.45,4.43,16.9,4.0
+SURV-20260401,29-Jun-2026,Kevin Mutua,rift valley ,agroforestry ,228.1,19.74,4.86,48.0 mg/kg,5.0
+SURV-20260123,2026-04-28,Faith Chepkoech,Western,Forest Edge,187.4g,18.51,4.09,17.8,4.0
+SURV-20260184,2026-05-06,brian   kiprop,Eastern Mau, FOREST EDGE ,213.3,19.94,4.46,43.2,1.0
+SURV-20260203,2026-03-31,Mercy Nekesa,Western,Wetland Buffer,188.1,16.64,3.95,36.7,4.0
+SURV-20260439,15-Jan-2026,Samuel Ng'ang'a,Central Highlands,AGROFORESTRY,165.5,16.68,4.24,17.9,4.0
+SURV-20260247,2026-05-17,Kevin Mutua,Nyanza,Forest Edge,270.9,16.31,3.8,31.4,3.0
+SURV-20260416,2026/05/02,Sarah O'Connor,Western,Forest Edge,279.7,18.57,4.33,N/A,5.0
+SURV-20260852,05/25/2026,Faith Chepkoech,Central Highlands,Agroforestry,350.4,17.93,4.07,20.3,1.0
+SURV-20260884,28-Jan-2026,kevin   mutua,nyanza,Forest Edge,246.5,21.37,4.22,14.0,3.0
+SURV-20260992,2026-04-09,Brian Kiprop,Nyanza,Deep Forest,250.7,15.11,3.53,4.5,3.0
+SURV-20260843,06/13/2026,Kevin Mutua,Eastern Mau,Agroforestry,198.5,19.16,4.24,14.4,4.0
+SURV-20260972,2026-03-17,Mercy Nekesa,Central Highlands,DEEP FOREST,161.0,21.8,,5.1,5.0
+SURV-20260130,2026-04-25,Peter Kamau,central highlands,Forest Edge,385.9,16.56,3.66,24.4,5.0
+SURV-20260638,2026-02-23,PETER KAMAU,Central Highlands,Forest Edge,289.9,17.61,4.49,17.8,4.0
+SURV-20260403,2026/02/27,fAITH cHEPKOECH,Central Highlands,Deep Forest,234.5,16.18,3.62,5.7,3.0
+SURV-20260860,2026-05-25,Sarah O'Connor,E. Mau,Agroforestry,229.4,19.19,3.9,11.6,5.0
+SURV-20260846,2026-01-01,Peter Kamau,Nyanza,Agroforestry,246.1,17.66,4.69,4.1,4.0
+SURV-20260736,2026-05-01,Sarah O'Connor, NYANZA ,Agroforestry,154.6,21.32,3.81,14.3,1.0
+SURV-20260999,2026-06-23,Faith Chepkoech,Western,Wetland Buffer,291.5g,16.07,3.79,28.0,4.0
+SURV-20260220,06/12/2026,BRIAN KIPROP,Eastern Mau,Forest Edge,273.0,18.51,4.12,18.9,4.0
+SURV-20260642,2026-06-14,Grace Wanjiku,Eastern Mau,Deep Forest,216.5g,19.78,4.61,13.3,5.0
+SURV-20260522,2026-01-27,Sarah O'Connor,Rift Valley,Agroforestry,330.4,18.92,3.77,24.8,4.0
+SURV-20260824,2026-04-28,Kevin Mutua,Nyanza,Wetland Buffer,239.1,18.12,3.72,3.7,3.0
+SURV-20260883,2026-03-22,David Ochieng,Rift Valley,Agroforestry,209.7,13.32,3.91,14.8,5.0
+SURV-20260679,2026-04-05,Mercy Nekesa,WESTERN,Deep Forest,207.9g,21.58,3.79,9.1,3.0
+SURV-20260625,2026-04-19,Mary Atieno,Rift Valley,agro-forestry,272.5g,18.68,4.32,20.5,2.0
+SURV-20260920,2026-04-25,Mary Atieno,Central Highlands,Deep Forest,175.5,21.67,4.39,21.7,4.0
+SURV-20260834,2026-01-26,Grace Wanjiku,Eastern Mau,Deep Forest,300.9,15.92,3.88,17.2,5.0
+SURV-20260387,2026-01-13,mary atieno,Nyanza,Wetland Buffer,292.6g,23.55,4.21,28.6,4.0
+SURV-20260696,2026-02-15,peter kamau,Rift Valley,Forest Edge,265.0,16.47,4.4,39.3,5.0
+SURV-20260807,2026-04-09,Grace Wanjiku,Eastern Mau,Forest Edge,223.9g,17.71,4.61,23.5,5.0
+SURV-20260510,2026-02-12,Peter Kamau,Nyanza,Agroforestry,253.5,17.73,4.43,46.3,4.0
+SURV-20260268,2026-03-04,Samuel Ng'ang'a,Central Highlands,Agroforestry,218.4,16.26,4.21,69.3,5.0
+SURV-20260897,2026-04-02,Mary Atieno,Nyanza,Wetland Buffer,188.1,104.5,3.86,8.2,5.0
+SURV-20260442,24-Feb-2026,Mary Atieno,Eastern Mau,Forest Edge,249.5,19.46,4.13,19.0,4.0
+SURV-20260497,2026-01-22,Mary Atieno,WESTERN,Agroforestry,,14.96,5.13,17.0 mg/kg,4.0
+SURV-20260830,2026-01-06,Mercy Nekesa,Rift Valley,Deep Forest,266.7,18.37,,6.1,4.0
+SURV-20260113,04/11/2026,David Ochieng,Nyanza,Forest Edge,229.5,17.52,4.72,7.8,2.0
+SURV-20260692,2026-05-24,Kevin Mutua,Central Highlands,Agroforestry,246.5,21.3,3.88,15.4,3.0
+SURV-20260233,2026-01-04,Mercy Nekesa,Eastern Mau,Forest-Edge,268.7,18.38,3.79,27.3,2.0
+SURV-20260953,2026-04-21,Grace Wanjiku,Western,Forest Edge,253.1,17.14,4.8,22.4,4.0
+SURV-20260608,2026-04-03,  mary atieno ,Eastern Mau,Forest Edge,259.7,19.81,4.16,23.0,4.0
+SURV-20260672,21-Apr-2026,Mary Atieno,Nyanza,Agroforestry,253.9,,4.06,14.5 mg/kg,5.0
+SURV-20260374,2026-03-09,Brian Kiprop,Western, FOREST EDGE ,276.7,18.29,4.16,5.6,3.0
+SURV-20260827,2026-05-03,David Ochieng,rift valley ,Agroforestry,151.7g,16.76,2.57,52.6,4.0
+SURV-20260664,2026-02-06,Mary Atieno,Eastern Mau,Forest Edge,226.5,17.12,4.02,35.3,3.0
+SURV-20260925,2026-02-14,Samuel Ng'ang'a,Eastern Mau,Forest Edge,250.6,16.58,4.09,13.5 mg/kg,5.0
+SURV-20260234,2026-05-17,Sarah O'Connor,Nyanza,Wetland Buffer,201.8,15.64,3.25,8.3,4.0
+SURV-20260819,2026-04-30,David Ochieng,Rift Valley,Agroforestry,215.3,18.28,4.25,23.2 mg/kg,4.0
+SURV-20260262,2026-01-31,Mercy Nekesa,Rift Valley,Wetland Buffer,265.0,20.23,4.74,18.9,5.0
+SURV-20260677,2026-04-15,David Ochieng,Nyanza,Agroforestry,9999.0,16.98,4.31,42.5,
+SURV-20260318,11-May-2026,Mary Atieno,Eastern Mau,Deep Forest,313.2,17.29,4.06,10.3,3.0
+SURV-20260649,22-Jun-2026,Mercy Nekesa,Central Highlands,Deep Forest,363.0,19.32,4.32,33.1,3.0
+SURV-20260411,2026-02-01,Grace Wanjiku,Western,Deep Forest,293.0,16.88,3.19,12.5,4.0
+SURV-20260983,04/09/2026,  grace wanjiku ,Western,Forest Edge,236.6,17.99,4.24,5.5,5.0
+SURV-20260710,2026-03-25,Faith Chepkoech,EASTERN MAU,Agroforestry,245.0,19.47,4.41,18.0,5.0
+SURV-20260359,01/17/2026,David Ochieng,nyanza,WETLAND BUFFER,265.3,14.81,3.7,9.2,4.0
+SURV-20260259,2026-02-01,Mary Atieno,Rift Valley,Forest Edge,204.8,19.36,4.33,28.6,4.0
+SURV-20260745,2026/05/24,Faith Chepkoech,Nyanza,Agroforestry,283.6,19.32,4.27,5.3,5.0
+SURV-20260628,2026/03/08,Mary Atieno,EASTERN MAU,Forest Edge,289.5,19.02,4.83,11.4,4.0
+SURV-20260633,2026-03-20,grace   wanjiku,Nyanza,Wetland Buffer,342.2,18.02,4.33,29.1,2.0
+SURV-20260283,2026-05-01,Samuel Ng'ang'a,Rift Valley,forest edge,275.6,20.42,3.78,23.2,2.0
+SURV-20260377,2026-05-13,Mercy Nekesa,Nyanza,Wetland Buffer,225.6,13.28,4.42,41.5,5.0
+SURV-20260385,2026-01-06,Samuel Ng'ang'a,Central Highlands,Forest Edge,213.2,16.77,4.7,null,4.0
+SURV-20260225,2026-05-10,  brian kiprop ,E. Mau,Wetland Buffer,235.5g,20.34,4.32,6.9,5.0
+SURV-20260987,2026-04-21,kEVIN mUTUA,Eastern Mau,Forest Edge,265.0,19.65,3.97,12.3,5.0
+SURV-20260904,2026-06-09,Faith Chepkoech,Eastern-Mau,Wetland,281.8,13.97,4.52,25.7 mg/kg,2.0
+SURV-20260473,2026-03-19,Brian Kiprop,Eastern Mau,Deep Forest,181.4,20.21,4.62,12.2,3.0
+SURV-20260348,2026-06-18,Sarah O'Connor,Rift Valley,Deep_Forest,345.9g,20.48,3.41,21.6,5.0
+SURV-20260506,2026-03-23,Faith Chepkoech,Rift Valley,Forest Edge,234.4,15.14,4.25,11.5,
+SURV-20260640,06/20/2026,Faith Chepkoech,Nyanza,Forest Edge,270.0,18.39,3.4,12.9,4.0
+SURV-20260858,2026-01-11,Mary Atieno,Eastern Mau,Agroforestry,265.0,14.52,4.61,4.8,5.0
+SURV-20260798,2026-03-24,David Ochieng,Eastern Mau,agro-forestry,209.5,17.5,3.13,10.7,5.0
+SURV-20260281,2026-02-19,sarah o'connor,Rift Valley,Agroforestry,193.6,17.55,3.9,18.8 mg/kg,5.0
+SURV-20260991,2026-03-03,Mary Atieno,Eastern Mau,Deep Forest,286.6,15.3,3.56,null,
+SURV-20260620,01/26/2026,Mercy Nekesa,E. Mau,wetland buffer,306.9,16.49,4.35,12.2,3.0
+SURV-20260939,2026-03-25,Mercy Nekesa,Eastern Mau,Forest Edge,193.5,18.14,5.2,39.5,2.0
+SURV-20260880,2026-04-24,David Ochieng,nyanza,Forest Edge,221.0g,17.77,4.36,31.1,4.0
+SURV-20260646,2026-03-01,fAITH cHEPKOECH,Rift Valley,Wetland Buffer,,,3.72,18.7,5.0
+SURV-20260929,2026-03-17,David Ochieng,Eastern Mau,Agroforestry,289.3,18.93,4.64,8.8,4.0
+SURV-20260557,2026-05-13,kEVIN mUTUA,Central Highlands, FOREST EDGE ,237.0,17.19,3.78,19.0,1.0
+SURV-20260682,2026-01-25,Grace Wanjiku,Western,Wetland Buffer,148.1,16.75,4.45,14.6,5.0
+SURV-20260578,04/05/2026,Sarah O'Connor,Western,Wetland,278.1,17.3,4.28,16.8,1.0
+SURV-20260796,2026-02-23,faith   chepkoech,E. Mau,Agroforestry,265.5,18.42,4.62,22.8,2.0
+SURV-20260086,07-May-2026,kevin   mutua,Nyanza,Forest Edge,270.8,17.19,3.56,21.2,3.0
+SURV-20260243,2026-01-18,Mercy Nekesa,Rift Valley,Agroforestry,153.1,16.83,4.02,50.5,4.0
+SURV-20260699,2026-01-10,Samuel Ng'ang'a,Central Highlands,Agroforestry,315.5,14.83,4.78,66.4,2.0
+SURV-20260988,2026-02-26,Faith Chepkoech,Nyanza,Agroforestry,267.8,17.16,3.99,18.8,5.0
+SURV-20260160,2026-05-22,Samuel Ng'ang'a,Western,Forest Edge,N/A,16.35,3.5,32.1,4.0
+SURV-20260525,2026-02-27,Peter Kamau,Nyanza,Wetland Buffer,198.1,17.29,4.67,12.6,3.0
+SURV-20260036,12-Jan-2026,Sarah O'Connor,Nyanza,DEEP FOREST,361.7,16.63,3.95,8.0,4.0
+SURV-20260541,2026-05-08,Brian Kiprop,Western,Agroforestry,280.3,19.48,3.93,19.2,4.0
+SURV-20260171,2026-01-20,Peter Kamau,Rift Valley,Agroforestry,307.9,21.32,4.04,15.9,4.0
+SURV-20260655,2026-04-10,David Ochieng,Central Highlands,Agroforestry,261.2,20.65,4.45,1.8,5.0
+SURV-20260975,2026/01/27,MARY ATIENO,EASTERN MAU,agro-forestry,-12.5,15.97,3.71,12.3,4.0
+SURV-20260941,2026-05-05,David Ochieng,Eastern Mau,Wetland Buffer,183.3,15.52,4.11,43.6,4.0
+SURV-20260934,2026-04-27,Mercy Nekesa,Western,Wetland Buffer,273.0,,3.97,22.4,3.0
+SURV-20260485,2026-03-25,Brian Kiprop,Nyanza,Deep Forest,301.9,18.39,4.53,7.6,4.0
+SURV-20260734,2026-05-20,kevin   mutua,Eastern Mau,Forest Edge,250.5,20.28,4.24,42.7,4.0
+SURV-20260096,02/21/2026,Grace Wanjiku,RIFT VALLEY, FOREST EDGE ,203.7,17.48,4.47,14.2,5.0
+SURV-20260564,2026/02/02,Mercy Nekesa,Central Highlands,Agroforestry,N/A,16.89,3.83,17.7,3.0
+SURV-20260241,2026-01-26,Mary Atieno,Western,Forest Edge,252.2,16.38,3.67,4.5,5.0
+SURV-20260743,2026-04-25,Brian Kiprop,Eastern Mau, FOREST EDGE ,358.5g,20.31,3.87,15.6,4.0
+SURV-20260864,2026-05-19,Samuel Ng'ang'a,Rift Valley,Forest Edge,158.7,18.47,5.12,9.0,5.0
+SURV-20260575,2026-01-02,dAVID oCHIENG,Eastern Mau,Agroforestry,274.6,15.88,,29.8,2.0
+SURV-20260691,2026-06-29,Sarah O'Connor,Western,Wetland Buffer,307.9,19.41,3.34,17.1,5.0
+SURV-20260461,05/11/2026,Sarah O'Connor,Western,Wetland Buffer,192.4,16.05,3.73,12.8,4.0
+SURV-20260892,2026-05-08,Faith Chepkoech,Western,Wetland Buffer,231.9,19.24,3.25,19.4,1.0
+SURV-20260554,2026-02-27,Peter Kamau,Rift Valley,Wetland Buffer,290.3,21.02,4.96,6.1,4.0
+SURV-20260858,2026-01-11,Mary Atieno,Eastern Mau,Agroforestry,223.8,14.52,4.61,4.8,4.0
+SURV-20260962,2026/03/15,Mercy Nekesa,RiftValley,Wetland Buffer,284.5,16.18,4.11,16.8,4.0
+SURV-20260207,2026-05-18,  mary atieno ,Nyanza,deep forest,358.5,18.38,4.31,21.9,4.0
+SURV-20260393,2026-03-08,Mercy Nekesa,Eastern Mau,Agroforestry,265.6,16.96,4.83,42.0,3.0
+SURV-20260795,2026-03-19,Brian Kiprop,Central Highlands,Deep_Forest,284.8,15.79,3.86,41.5,3.0
+SURV-20260871,03/24/2026,GRACE WANJIKU,Rift Valley,Agroforestry,266.6,19.65,4.6,11.0,4.0
+SURV-20260398,2026-02-05,Peter Kamau,Central Highlands,Forest Edge,251.0,21.29,4.27,30.5,4.0
+SURV-20260767,2026-04-21,mary atieno,Central Highlands,Agroforestry,182.5,17.82,3.27,19.1 mg/kg,
+SURV-20260931,2026-04-07,Grace Wanjiku,Nyanza,Agroforestry,340.4g,18.77,4.32,31.5,4.0
+SURV-20260218,2026-01-18,sarah   o'connor,Nyanza,Wetland Buffer,264.9g,17.05,4.83,44.1,4.0
+SURV-20260005,2026-03-19,david   ochieng,Nyanza, FOREST EDGE ,328.2,18.69,3.35,5.1,3.0
+SURV-20260769,2026-01-26,Grace Wanjiku, eastern mau ,Deep Forest,201.0,16.87,4.62,10.9 mg/kg,3.0
+SURV-20260643,2026-06-03,Brian Kiprop,Rift valley,Agroforestry,145.6,18.49,,18.8,
+SURV-20260982,2026-05-07,  peter kamau ,Rift Valley,Forest Edge,127.0,20.07,-1.5,27.6,4.0
+SURV-20260613,2026-05-22,Peter Kamau,Western,Agroforestry,214.3g,17.84,4.85,6.4,4.0
+SURV-20260739,13-May-2026,Grace Wanjiku,Rift Valley,Deep Forest,279.0,16.95,4.27,8.7,3.0
+SURV-20260547,2026-03-19,Peter Kamau,Eastern Mau,Wetland Buffer,251.0g,18.54,,N/A,5.0
+SURV-20260726,2026-01-22,Sarah O'Connor,Eastern Mau,DEEP FOREST,200.1,16.62,4.1,15.5,5.0
+SURV-20260741,2026-05-28,Brian Kiprop,Eastern Mau,Forest Edge,143.7,18.09,3.96,9.9,4.0
+SURV-20260684,22-Jun-2026,Sarah O'Connor,EASTERN MAU,Agroforestry,315.5,12.46,4.05,11.2,4.0
+SURV-20260099,04/25/2026,gRACE wANJIKU,Western,Forest Edge,281.5,16.92,4.47,15.7,2.0
+SURV-20260805,2026/05/13,David Ochieng, NYANZA ,Forest Edge,334.9,19.51,4.4,N/A,2.0
+SURV-20260728,2026-01-16,Mary Atieno,Western,Forest Edge,250.8,14.72,4.27,16.3 mg/kg,2.0
+SURV-20260574,2026-01-09,KEVIN MUTUA,Western,Deep Forest,240.0,19.22,3.87,32.7,4.0
+SURV-20260407,2026-03-20,Samuel Ng'ang'a,Central Highlands,Agroforestry,160.5,17.33,4.61,ND,5.0
+SURV-20260503,2026-06-23,Faith Chepkoech,Rift Valley,Wetland Buffer,278.9,19.41,3.8,null,1.0
+SURV-20260048,2026-06-10,Peter Kamau,Western,Agroforestry,245.1,18.42,4.36,21.7,4.0
+SURV-20260033,2026-01-17,Sarah O'Connor,Rift Valley,Forest Edge,162.0,16.27,4.16,19.8,4.0
+SURV-20260930,2026-04-15,mERCY nEKESA,Rift Valley,Deep Forest,184.9,19.07,3.63,9.0,4.0
+SURV-20260780,2026-06-03,Peter Kamau,Rift Valley,Forest Edge,241.9,19.91,4.27,14.3,4.0
+SURV-20260840,2026-06-13,Mary Atieno,Nyanza,Forest Edge,273.1,17.15,4.08,10.5,1.0
+SURV-20260201,2026-03-07,Kevin Mutua,Nyanza,Forest Edge,215.7g,17.66,3.48,4.4,2.0
+SURV-20260135,2026-05-24,Peter Kamau,Central Highlands,Agroforestry,273.9,17.66,4.5,19.1,3.0
+SURV-20260028,2026-05-29,faith   chepkoech,Rift Valley,Agroforestry,180.2,20.29,3.8,15.5,4.0
+SURV-20260964,2026-02-09,Kevin Mutua,Eastern Mau,Agroforestry,174.8,18.97,4.36,16.6,3.0
+SURV-20260231,03/25/2026,Kevin Mutua,Eastern Mau,Forest Edge,287.2,118.0,4.18,14.5,5.0
+SURV-20260490,2026-04-20,Mary Atieno,Rift Valley,Agroforestry,308.5,15.1,4.02,25.9,3.0
+SURV-20260773,2026-01-01,Samuel Ng'ang'a,Nyanza,Wetland Buffer,237.2,18.89,4.2,ND,3.0
+SURV-20260379,2026-03-10,Mary Atieno,Nyanza,Forest-Edge,285.6,17.87,3.63,6.5,4.0
+SURV-20260289,2026-04-08,David Ochieng,Rift Valley,Forest Edge,254.7,18.83,3.21,10.7,4.0
+SURV-20260419,2026-02-23,Kevin Mutua,Western,Forest Edge,273.1,15.62,4.23,17.7,
+SURV-20260675,2026-04-22,Sarah O'Connor,Western,Agroforestry,330.7,20.26,4.15,17.8,5.0
+SURV-20260392,2026-02-02,Mary Atieno,Western,Deep Forest,300.1,16.03,4.11,3.2 mg/kg,4.0
+SURV-20260593,2026-02-13,Samuel Ng'ang'a,Central,Deep Forest,336.3,15.54,3.47,5.5,4.0
+SURV-20260499,2026-06-16,Brian Kiprop,Rift Valley,DEEP FOREST,327.2,14.65,4.24,9.9,
+SURV-20260139,2026-03-04,Sarah O'Connor,Eastern Mau,Deep Forest,261.4,17.5,4.08,11.0,4.0
+SURV-20260063,07-Mar-2026,David Ochieng,Eastern-Mau,Agroforestry,207.8,16.51,4.58,11.9,3.0
+SURV-20260472,2026-05-25,Peter Kamau,Eastern Mau,WETLAND BUFFER,166.6,17.64,4.21,27.9,3.0
+SURV-20260648,07-Apr-2026,Peter Kamau,Western,Deep Forest,285.5,17.13,4.27,30.6,4.0
+SURV-20260129,2026-04-14,Mary Atieno,Nyanza,Forest Edge,261.0,19.82,4.46,5.9,5.0
+SURV-20260144,15-Mar-2026,Kevin Mutua,Western,Deep Forest,265.0,12.84,4.29,41.4,5.0
+SURV-20260521,2026-03-06,Kevin Mutua,Eastern Mau,Forest Edge,289.7g,18.57,3.64,6.9,4.0
+SURV-20260839,01/03/2026,Faith Chepkoech,WESTERN,Agroforestry,176.1,12.76,4.36,11.9,2.0
+SURV-20260605,2026-05-29,David Ochieng,Eastern Mau,Forest Edge,265.0,18.37,3.11,30.4,5.0
+SURV-20260065,15-Mar-2026,Sarah O'Connor,Rift Valley,Agroforestry,378.2,17.33,4.45,18.4,5.0
+SURV-20260813,05/04/2026,Peter Kamau,Nyanza,Deep Forest,229.8,18.28,4.49,11.1,3.0
+SURV-20260015,2026-05-10,mary   atieno,Rift valley,Agroforestry,273.2,14.06,4.26,12.9,4.0
+SURV-20260157,2026-01-23,David Ochieng,Eastern Mau,Forest Edge,303.3,19.23,5.01,9.1,1.0
+SURV-20260041,2026-01-30,Sarah O'Connor,Eastern Mau,Forest Edge,217.9,21.03,2.87,32.4,4.0
+SURV-20260493,2026-05-16,Grace Wanjiku,nyanza,Forest Edge,270.6,19.18,3.82,14.7,5.0
+SURV-20260380,02/17/2026,Mary Atieno,Rift Valley,Deep Forest,240.4g,17.88,4.32,12.1,5.0
+SURV-20260188,2026-03-10,Mary Atieno,Central Highlands,agro-forestry,268.3g,16.57,4.18,3.8,5.0
+SURV-20260764,2026-06-18,Peter Kamau,Eastern Mau,Forest Edge,N/A,19.16,4.21,null,3.0
+SURV-20260217,2026-01-15,Mary Atieno,RiftValley,Forest Edge,263.2,14.51,3.51,8.0,3.0
+SURV-20260922,14-Apr-2026,  mary atieno ,Rift Valley,Forest Edge,255.0,17.35,3.72,14.7,1.0
+SURV-20260792,2026-03-23,Kevin Mutua,Rift Valley,Forest Edge,244.5,18.27,4.17,5.0,4.0
+SURV-20260053,2026-03-07,Mary Atieno,Eastern-Mau,Agroforestry,225.4,16.62,4.29,56.5 mg/kg,5.0
+SURV-20260879,2026-04-09,sARAH o'cONNOR,Rift Valley,Agroforestry,233.2,17.07,4.31,27.6,5.0
+SURV-20260338,2026-02-27,fAITH cHEPKOECH, NYANZA ,Agroforestry,309.5,15.38,4.49,1.4,3.0
+SURV-20260749,2026-02-26,KEVIN MUTUA,Rift Valley,agro-forestry,280.9,17.99,4.95,27.8,3.0
+SURV-20260720,2026-04-18,Mary Atieno,Western,Agroforestry,296.9,18.61,4.45,8.9,5.0
+SURV-20260725,05/22/2026,Mary Atieno,Rift Valley,Forest Edge,9999.0,-4.2,3.95,12.7,4.0
+SURV-20260296,2026-04-04,Mary Atieno,Rift Valley,Forest Edge,283.9,16.53,4.27,19.9,5.0
+SURV-20260702,21-Apr-2026,David Ochieng,Central Highlands,Agroforestry,240.6,18.4,4.1,7.9,3.0
+SURV-20260252,03/30/2026,brian   kiprop,Eastern Mau,DEEP FOREST,missing,17.75,3.62,30.2,4.0
+SURV-20260727,05/10/2026,Mercy Nekesa,Rift Valley,Deep Forest,250.2g,16.0,4.18,19.8,4.0
+SURV-20260462,2026-01-26,Samuel Ng'ang'a,Rift Valley,Deep Forest,282.1g,15.59,4.23,8.0,4.0
+SURV-20260456,2026-04-10,Grace Wanjiku,Eastern Mau,Agroforestry,164.8,14.7,3.68,14.0,5.0
+SURV-20260271,2026-02-23,Samuel Ng'ang'a,Central Highlands,Agroforestry,310.7,21.83,3.57,3.9,4.0
+SURV-20260816,2026-05-31,David Ochieng,Rift Valley,Agroforestry,210.0,15.8,3.77,20.7,3.0
+SURV-20260863,01/22/2026,Kevin Mutua,Central Highlands,Forest Edge,240.6,16.13,4.28,30.3,4.0
+SURV-20260270,2026-04-17,Grace Wanjiku,Rift Valley,Wetland Buffer,233.2,18.83,3.68,19.3,3.0
+SURV-20260500,2026-03-18,Kevin Mutua,Nyanza,Agroforestry,231.3,18.8,3.61,5.5,3.0
+SURV-20260202,2026-06-13,BRIAN KIPROP,Nyanza,wetland buffer,221.0,15.8,3.86,22.2,4.0
+SURV-20260162,2026-04-30,Brian Kiprop,Nyanza,Forest Edge,350.4g,18.85,4.33,6.9,1.0
+SURV-20260556,2026-04-01,DAVID OCHIENG,Western,Deep Forest,254.9,18.61,,53.6,1.0
+SURV-20260730,2026-04-29,David Ochieng,Rift Valley,Wetland Buffer,226.4,18.88,3.98,22.2,2.0
+SURV-20260402,2026-05-20,Faith Chepkoech,Eastern Mau,Deep Forest,253.1,18.9,4.6,11.2,2.0
+SURV-20260703,2026-01-31,Peter Kamau,Rift Valley,Agroforestry,179.0g,15.52,3.04,7.8 mg/kg,6.0
+SURV-20260477,2026-06-02,Brian Kiprop,Rift Valley,Forest Edge,247.8,14.57,4.33,19.3,2.0
+SURV-20260822,2026-04-30,Sarah O'Connor,Rift Valley,DEEP FOREST,237.5,21.19,3.71,17.1,
+SURV-20260772,2026-06-27,Samuel Ng'ang'a,Western,Deep Forest,278.7,19.18,3.65,1.7 mg/kg,4.0
+SURV-20260106,2026-05-22,dAVID oCHIENG,Western,Deep_Forest,204.1,16.48,3.36,31.2,5.0
+SURV-20260566,12-Feb-2026,Brian Kiprop,Rift Valley,Agroforestry,237.3,18.26,4.43,14.5,3.0
+SURV-20260390,2026-01-28,  mercy nekesa ,Eastern-Mau,Forest Edge,259.1,14.96,3.81,ND,5.0
+SURV-20260002,20-May-2026,Sarah O'Connor,Rift Valley,Agroforestry,208.5,18.55,3.93,6.9,5.0
+SURV-20260102,2026-02-05,BRIAN KIPROP,Rift Valley,Forest Edge,310.0,,4.56,7.6,4.0
+SURV-20260501,2026-01-21,Mary Atieno,Nyanza,Forest Edge,265.0,18.52,4.56,null,5.0
+SURV-20260562,08-Jan-2026,Faith Chepkoech,Nyanza,Deep Forest,329.2,18.41,4.45,3.6 mg/kg,3.0
+SURV-20260932,06-May-2026,Brian Kiprop,Nyanza,Forest Edge,155.6,16.15,3.83,5.7,4.0
+SURV-20260081,2026-06-19,Mercy Nekesa,Eastern Mau,Agroforestry,256.5,21.07,4.85,23.4,4.0
+SURV-20260206,2026-02-17,Mercy Nekesa,E. Mau,AGROFORESTRY,279.6g,15.88,3.84,8.1,4.0
+SURV-20260035,2026-06-09,Grace Wanjiku,RIFT VALLEY,forest edge,212.5,15.82,3.6,29.6 mg/kg,6.0
+SURV-20260943,06/14/2026,Kevin Mutua,Rift Valley,Deep Forest,272.1,16.96,4.6,15.2,3.0
+SURV-20260776,2026-06-21,David Ochieng,Rift Valley,Agroforestry,242.2,16.27,4.18,23.4,4.0
+SURV-20260509,2026-02-18,Kevin Mutua,Eastern Mau,Agroforestry,252.6,13.7,3.5,N/A,4.0
+SURV-20260428,2026-05-25,Mercy Nekesa,EASTERN MAU,Deep Forest,246.9,18.47,3.87,27.7,4.0
+SURV-20260455,2026/04/18,Mary Atieno,RIFT VALLEY,AGROFORESTRY,222.5,18.96,3.98,13.8,1.0
+SURV-20260761,2026-02-01,Samuel Ng'ang'a,rift valley ,Deep Forest,265.0,,4.75,11.4,5.0
+SURV-20260367,2026-03-26,Samuel Ng'ang'a,Eastern Mau,Forest Edge,258.3,17.44,4.28,16.0,4.0
+SURV-20260092,2026-05-25,Brian Kiprop,Nyanza,Wetland Buffer,240.6,16.11,3.91,6.0,5.0
+SURV-20260340,2026-06-21,Brian Kiprop,Rift Valley,Forest Edge,240.2,18.55,3.82,45.7,5.0
+SURV-20260898,2026-01-10,kEVIN mUTUA, eastern mau ,Forest Edge,196.8g,15.3,3.6,8.2,4.0
+SURV-20260565,2026-06-10,  mary atieno ,Western,agroforestry ,309.4,13.71,4.37,10.4,4.0
+SURV-20260346,2026-02-16,Mercy Nekesa,Nyanza,Forest Edge,207.9,17.08,3.9,24.1,5.0
+SURV-20260777,2026-03-18,Samuel Ng'ang'a,Nyanza,Agroforestry,234.7,18.85,3.74,15.0,4.0
+SURV-20260884,28-Jan-2026,kevin   mutua,nyanza,Forest Edge,246.5,21.37,4.22,14.0,3.0
+SURV-20260242,2026-04-16,Sarah O'Connor,Rift Valley,Forest Edge,292.7,15.77,5.03,38.8,4.0
+SURV-20260014,18-May-2026,sAMUEL nG'ANG'A,Central Highlands,agro-forestry,338.0,20.29,4.72,5.3,4.0
+SURV-20260316,29-Apr-2026,Faith Chepkoech,Nyanza,Forest Edge,298.0,16.61,4.25,null,3.0
+SURV-20260601,2026-04-21,Samuel Ng'ang'a,CENTRAL HIGHLANDS,Agroforestry,269.4,14.95,4.17,66.8,3.0
+SURV-20260388,2026/05/30,Samuel Ng'ang'a,Rift Valley,Forest Edge,161.7g,16.44,4.41,35.5,2.0
+SURV-20260167,2026-02-27,  grace wanjiku ,Western,Wetland Buffer,282.5,17.38,3.64,22.9,4.0
+SURV-20260841,2026-02-22,  brian kiprop ,E. Mau,Deep Forest,280.0,19.04,4.6,29.1,5.0
+SURV-20260021,04/01/2026,gRACE wANJIKU,Western,Deep Forest,111.6,17.03,3.28,15.1,3.0
+SURV-20260647,2026-03-24,  samuel ng'ang'a ,Eastern Mau,Deep Forest,176.4,19.25,4.56,24.5,3.0
+SURV-20260832,2026-02-13,Mercy Nekesa,Central Highlands,Agroforestry,246.4,20.09,3.94,30.7,5.0
+SURV-20260563,2026-03-30,faith   chepkoech,Western,Deep Forest,247.7,15.19,4.26,11.4,2.0
+SURV-20260859,01-May-2026,mARY aTIENO,Eastern Mau,Deep Forest,265.0,11.89,4.11,16.6,5.0
+SURV-20260687,2026-03-15,Brian Kiprop,Rift Valley,Forest Edge,235.4,18.92,4.31,19.1,4.0
+SURV-20260958,2026-04-25,Mary Atieno,Eastern Mau,Forest Edge,183.1,18.86,4.47,17.5,3.0
+SURV-20260190,2026-02-24,gRACE wANJIKU,Nyanza,Wetland Buffer,287.8,15.9,3.95,18.3,4.0
+SURV-20260976,2026-02-10,Grace Wanjiku,Eastern Mau,Deep Forest,192.8,16.83,4.42,11.2,4.0
+SURV-20260700,2026-01-18,Mercy Nekesa,Nyanza,Wetland Buffer,214.1,16.1,2.85,ND,4.0
+SURV-20260511,2026-06-29,Samuel Ng'ang'a,Eastern Mau,Agroforestry,229.5,15.86,41.0,31.1,3.0
+SURV-20260475,2026-04-25,Mercy Nekesa,Rift Valley,agro-forestry,341.9,18.27,4.11,14.8,4.0
+SURV-20260857,2026-02-14,Samuel Ng'ang'a,Eastern Mau,deep forest,222.9,18.9,4.72,3.3,4.0
+SURV-20260748,2026-02-26,Samuel Ng'ang'a,Rift Valley,Forest Edge,215.2,20.87,3.86,38.6,4.0
+SURV-20260253,2026-02-03,Grace Wanjiku,Eastern Mau,agroforestry ,174.8,18.53,4.2,28.3,4.0
+SURV-20260022,2026-03-08,Grace Wanjiku,nyanza,Forest Edge,133.0,17.85,4.61,37.7,3.0
+SURV-20260460,2026-01-20,Mary Atieno,RIFT VALLEY,Agroforestry,206.2,15.76,3.37,17.1,4.0
+SURV-20260277,03/26/2026,Peter Kamau,Eastern Mau,Agroforestry,219.8,17.15,3.5,16.5,6.0
+SURV-20260956,04/20/2026,BRIAN KIPROP,Central Highlands,Forest Edge,235.6,17.47,4.5,4.1,2.0
+SURV-20260386,2026-01-23,Faith Chepkoech, eastern mau ,Deep Forest,312.4,16.0,3.23,12.2,5.0
+SURV-20260806,05/21/2026,Grace Wanjiku,Nyanza,Forest Edge,213.0,19.35,3.3,N/A,2.0
+SURV-20260344,2026-04-03,mary   atieno, NYANZA ,Forest Edge,302.9,19.26,4.16,40.0,1.0
+SURV-20260770,2026-03-09,David Ochieng,Western,Wetland Buffer,209.2,14.36,4.37,36.1,4.0
+SURV-20260131,2026-04-12,Brian Kiprop,Central Highlands,Forest Edge,259.4,16.61,4.0,12.5,3.0
+SURV-20260872,2026-02-06,Faith Chepkoech,Rift Valley,Agroforestry,304.1,16.92,3.96,9.9 mg/kg,4.0
+SURV-20260088,2026-02-26,mercy   nekesa,Western, FOREST EDGE ,182.6,18.17,3.75,37.7,3.0
+SURV-20260331,2026-04-09,BRIAN KIPROP,Western,Agroforestry,338.7,19.45,4.34,14.7,4.0
+SURV-20260467,30-Jan-2026,Peter Kamau,Rift Valley,Deep Forest,222.8,15.39,4.63,11.3,5.0
+SURV-20260122,2026-05-01,  grace wanjiku ,Eastern Mau,Forest Edge,225.2,18.89,4.11,9.8,5.0
+SURV-20260885,2026-05-27,Peter Kamau,Rift Valley,AGROFORESTRY,265.0,17.52,3.98,12.9,5.0
+SURV-20260861,2026-06-24,Sarah O'Connor,Nyanza,Agroforestry,289.7,17.62,4.61,12.9,4.0
