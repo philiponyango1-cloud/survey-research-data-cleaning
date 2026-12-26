@@ -1,0 +1,31 @@
+name: Run Data Cleaning Pipeline
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'generate_messy_survey.py'
+      - 'clean_survey_pipeline.py'
+      - '.github/workflows/run_pipeline.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install -r requirements.txt
+          python generate_messy_survey.py
+          python clean_survey_pipeline.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add raw_field_survey.csv cleaned_field_survey.csv cleaning_audit_chart.png
+          git commit -m "Generate raw dataset, cleaned output, and visual audit chart" || exit 0
+          git push
